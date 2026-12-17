@@ -1,0 +1,127 @@
+{
+  "sizes": {
+    "concrete": [
+      80,
+      150,
+      300,
+      600,
+      1030
+    ],
+    "airfoil": [
+      80,
+      150,
+      300,
+      600,
+      1503
+    ],
+    "diabetes": [
+      80,
+      150,
+      300,
+      442
+    ],
+    "energy": [
+      80,
+      150,
+      300,
+      600,
+      768
+    ],
+    "wine_red": [
+      80,
+      150,
+      300,
+      600,
+      1599
+    ],
+    "realestate": [
+      80,
+      150,
+      300,
+      414
+    ],
+    "yacht": [
+      80,
+      150,
+      300,
+      308
+    ]
+  },
+  "meta": {
+    "concrete": {
+      "n_full": 1030,
+      "sha256": "d2f93c0b535b950326d30195e7117c9d6d9f26697f54e0f24a3ca8351c5a5b42",
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1030
+      ]
+    },
+    "airfoil": {
+      "n_full": 1503,
+      "sha256": "484560f12a520526e994a2f55c15e167eda38acbe5b0e12aa1aca3a823895957",
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1503
+      ]
+    },
+    "diabetes": {
+      "n_full": 442,
+      "sha256": "135d59d2ba53179fee4520a6e1e6d6b7b92c8b5beeede48bead69b4a74d61f77",
+      "sizes": [
+        80,
+        150,
+        300,
+        442
+      ]
+    },
+    "energy": {
+      "n_full": 768,
+      "sha256": "aa6ef67ca39d222d0ba934cc7faa2bee600cc0b140dac96d3a232defa1c5f1b0",
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        768
+      ]
+    },
+    "wine_red": {
+      "n_full": 1599,
+      "sha256": "b296b75751d948667ba9dc0b7fd756eeda1fdaa8fb561465686bd870ca86a9ee",
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1599
+      ]
+    },
+    "realestate": {
+      "n_full": 414,
+      "sha256": "5ad95008fad92a5f92dbd6dcae9da1fdbdb0889c666e3a0fa517e1adc2b6a0fa",
+      "sizes": [
+        80,
+        150,
+        300,
+        414
+      ]
+    },
+    "yacht": {
+      "n_full": 308,
+      "sha256": "262d5086d2eb3201b24ca5d8c0bd115180987e6b24026eaa6fd013051fd0ced4",
+      "sizes": [
+        80,
+        150,
+        300,
+        308
+      ]
+    }
+  },
+  "elapsed_s": 1853.0
+}

@@ -1,0 +1,2 @@
+n_conditions,n_keep,n_violate,eps_in_sample,n_at_or_below,kept_at_or_below,retention_in_sample,cf_eps_mean,cf_eps_p05,cf_eps_p95,cf_retention,cf_false_pass
+35,30,5,0.1777762814305631,31,30,0.967741935483871,0.18305078469272354,0.1777762814305631,0.2019405863523259,1.0,0.243

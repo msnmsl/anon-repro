@@ -1,0 +1,31 @@
+{
+  "n_conditions": 35,
+  "rho_observed": 0.8736694677871149,
+  "seed": 20261119,
+  "standard_permutation": {
+    "B": 200000,
+    "p": 4.9999750001249995e-06
+  },
+  "family_stratified_permutation": {
+    "B": 200000,
+    "p": 4.9999750001249995e-06,
+    "families": {
+      "photometric": 12,
+      "sensor": 12,
+      "geometric": 8,
+      "background": 3
+    }
+  },
+  "sample_cluster_bootstrap": {
+    "B": 20000,
+    "n_samples": 11,
+    "rho_mean": 0.8166222689075632,
+    "ci95": [
+      0.627170868347339,
+      0.919047619047619
+    ],
+    "frac_positive": 1.0
+  },
+  "family_icc_y_rank": 0.6860388286713577,
+  "implied_n_eff": 5.873389186018708
+}

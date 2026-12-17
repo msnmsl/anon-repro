@@ -1,0 +1,120 @@
+P3-Q1 / C4 mechanism check: airfoil equal-size control (real runs)
+==============================================================================
+
+Design: fail = verdict failure (keep_all == False). AUC>0.5 means a larger
+distance predicts failure. Type-B = full(1503) vs subsample (shipped).
+Type-A = two independent same-size subsamples (distance ~ 0 anchor).
+
+-- B (full→sub, shipped) --
+   nammd_agg  0.286 (SE 0.153, 95%CI [0.000,0.585], boot[0.000,0.700], p1=0.899, nF/nK=5/7)
+   ks_mean    0.943 (SE 0.080, 95%CI [0.787,1.000], boot[0.750,1.000], p1=0.005, nF/nK=5/7)
+   ks_max     0.914 (SE 0.097, 95%CI [0.725,1.000], boot[0.667,1.000], p1=0.008, nF/nK=5/7)
+   psi_mean   0.971 (SE 0.057, 95%CI [0.860,1.000], boot[0.833,1.000], p1=0.003, nF/nK=5/7)
+   raw_mmd    0.429 (SE 0.173, 95%CI [0.090,0.767], boot[0.000,0.875], p1=0.681, nF/nK=5/7)
+   energy     0.857 (SE 0.122, 95%CI [0.618,1.000], boot[0.556,1.000], p1=0.024, nF/nK=5/7)
+   sw1        0.971 (SE 0.057, 95%CI [0.860,1.000], boot[0.833,1.000], p1=0.003, nF/nK=5/7)
+
+-- A (equal-size, measured) --
+   nammd_agg  0.375 (SE 0.173, 95%CI [0.037,0.713], boot[0.000,0.875], p1=0.770, nF/nK=4/8)
+   ks_mean    0.969 (SE 0.066, 95%CI [0.840,1.000], boot[0.829,1.000], p1=0.004, nF/nK=4/8)
+   ks_max     0.875 (SE 0.125, 95%CI [0.629,1.000], boot[0.583,1.000], p1=0.022, nF/nK=4/8)
+   psi_mean   0.875 (SE 0.125, 95%CI [0.629,1.000], boot[0.600,1.000], p1=0.024, nF/nK=4/8)
+   raw_mmd    0.250 (SE 0.147, 95%CI [0.000,0.538], boot[0.000,0.800], p1=0.923, nF/nK=4/8)
+   energy     0.375 (SE 0.173, 95%CI [0.037,0.713], boot[0.000,0.943], p1=0.770, nF/nK=4/8)
+   sw1        0.750 (SE 0.164, 95%CI [0.428,1.000], boot[0.429,1.000], p1=0.107, nF/nK=4/8)
+
+-- B residualized on log(nP/nQ) --
+   nammd_agg  0.543 (SE 0.176, 95%CI [0.198,0.888], boot[0.188,0.889], p1=0.438, nF/nK=5/7)
+   ks_mean    0.371 (SE 0.167, 95%CI [0.045,0.698], boot[0.000,0.750], p1=0.784, nF/nK=5/7)
+   ks_max     0.371 (SE 0.167, 95%CI [0.045,0.698], boot[0.000,0.829], p1=0.784, nF/nK=5/7)
+   psi_mean   0.457 (SE 0.174, 95%CI [0.115,0.799], boot[0.000,0.914], p1=0.622, nF/nK=5/7)
+   raw_mmd    0.343 (SE 0.163, 95%CI [0.024,0.662], boot[0.000,0.800], p1=0.828, nF/nK=5/7)
+   energy     0.429 (SE 0.173, 95%CI [0.090,0.767], boot[0.086,0.812], p1=0.681, nF/nK=5/7)
+   sw1        0.543 (SE 0.176, 95%CI [0.198,0.888], boot[0.148,0.914], p1=0.438, nF/nK=5/7)
+
+-- B within-nQ centered --
+   nammd_agg  0.429 (SE 0.173, 95%CI [0.090,0.767], boot[0.000,0.829], p1=0.681, nF/nK=5/7)
+   ks_mean    0.429 (SE 0.173, 95%CI [0.090,0.767], boot[0.086,0.800], p1=0.681, nF/nK=5/7)
+   ks_max     0.343 (SE 0.163, 95%CI [0.024,0.662], boot[0.000,0.800], p1=0.828, nF/nK=5/7)
+   psi_mean   0.457 (SE 0.174, 95%CI [0.115,0.799], boot[0.000,0.914], p1=0.622, nF/nK=5/7)
+   raw_mmd    0.371 (SE 0.167, 95%CI [0.045,0.698], boot[0.031,0.771], p1=0.784, nF/nK=5/7)
+   energy     0.286 (SE 0.153, 95%CI [0.000,0.585], boot[0.000,0.700], p1=0.899, nF/nK=5/7)
+   sw1        0.400 (SE 0.170, 95%CI [0.067,0.733], boot[0.000,1.000], p1=0.735, nF/nK=5/7)
+
+-- B verdict / matched-size distance --
+   nammd_agg  0.171 (SE 0.122, 95%CI [0.000,0.411], boot[0.000,0.519], p1=0.976, nF/nK=5/7)
+   ks_mean    0.971 (SE 0.057, 95%CI [0.860,1.000], boot[0.833,1.000], p1=0.003, nF/nK=5/7)
+   ks_max     0.743 (SE 0.155, 95%CI [0.440,1.000], boot[0.400,1.000], p1=0.101, nF/nK=5/7)
+   psi_mean   0.971 (SE 0.057, 95%CI [0.860,1.000], boot[0.833,1.000], p1=0.003, nF/nK=5/7)
+   raw_mmd    0.429 (SE 0.173, 95%CI [0.090,0.767], boot[0.000,1.000], p1=0.681, nF/nK=5/7)
+   energy     0.657 (SE 0.168, 95%CI [0.327,0.987], boot[0.200,1.000], p1=0.216, nF/nK=5/7)
+   sw1        1.000 (SE 0.000, 95%CI [1.000,1.000], boot[1.000,1.000], p1=0.001, nF/nK=5/7)
+
+-- A residualized on log(n) [absolute size] --
+   nammd_agg  0.469 (SE 0.182, 95%CI [0.111,0.826], boot[0.000,0.906], p1=0.596, nF/nK=4/8)
+   ks_mean    0.625 (SE 0.182, 95%CI [0.269,0.981], boot[0.250,1.000], p1=0.285, nF/nK=4/8)
+   ks_max     0.531 (SE 0.185, 95%CI [0.169,0.893], boot[0.000,1.000], p1=0.451, nF/nK=4/8)
+   psi_mean   0.594 (SE 0.184, 95%CI [0.234,0.954], boot[0.200,1.000], p1=0.341, nF/nK=4/8)
+   raw_mmd    0.344 (SE 0.167, 95%CI [0.015,0.672], boot[0.000,0.906], p1=0.816, nF/nK=4/8)
+   energy     0.406 (SE 0.177, 95%CI [0.060,0.752], boot[0.000,1.000], p1=0.715, nF/nK=4/8)
+   sw1        0.281 (SE 0.155, 95%CI [0.000,0.585], boot[0.000,0.701], p1=0.893, nF/nK=4/8)
+
+-- A SW1 seed=1 --
+   sw1        0.750 (SE 0.164, 95%CI [0.428,1.000], boot[0.429,1.000], p1=0.107, nF/nK=4/8)
+
+-- A SW1 seed=2 --
+   sw1        0.750 (SE 0.164, 95%CI [0.428,1.000], boot[0.429,1.000], p1=0.107, nF/nK=4/8)
+
+-- A SW1 seed=3 --
+   sw1        0.750 (SE 0.164, 95%CI [0.428,1.000], boot[0.429,1.000], p1=0.107, nF/nK=4/8)
+
+-- A SW1 seed=7 --
+   sw1        0.750 (SE 0.164, 95%CI [0.428,1.000], boot[0.429,1.000], p1=0.107, nF/nK=4/8)
+
+-- A SW1 seed=11 --
+   sw1        0.750 (SE 0.164, 95%CI [0.428,1.000], boot[0.429,1.000], p1=0.107, nF/nK=4/8)
+
+== type-A pairs (distances) ==
+      pair  n_P  n_Q  n_agg_P  n_agg_Q  nammd_agg  nammd_recomputed  ks_mean  ks_max  psi_mean  raw_mmd  energy    sw1  keep_all
+  A:n80:s1   80   80       54       56    -0.0039           -0.0039   0.0796  0.1131    0.1578  -0.0120 -0.0309 0.1478     False
+  A:n80:s2   80   80       54       56    -0.0048           -0.0048   0.0898  0.1442    0.1938  -0.0123 -0.0314 0.1362     False
+ A:n80:s12   80   80       56       56    -0.0020           -0.0020   0.0750  0.1071    0.1173  -0.0109 -0.0258 0.1371     False
+ A:n150:s1  150  150       76       86    -0.0026           -0.0026   0.0586  0.1166    0.1177  -0.0081 -0.0254 0.2278      True
+ A:n150:s2  150  150       76       82    -0.0029           -0.0029   0.0658  0.1297    0.0941  -0.0080 -0.0223 0.1813      True
+A:n150:s12  150  150       86       82    -0.0024           -0.0024   0.0632  0.1347    0.0649  -0.0062 -0.0153 0.1501     False
+ A:n300:s1  300  300      100      104    -0.0026           -0.0026   0.0345  0.1004    0.0204  -0.0075 -0.0256 0.0941      True
+ A:n300:s2  300  300      100      104    -0.0025           -0.0025   0.0400  0.1004    0.0215  -0.0073 -0.0248 0.1022      True
+A:n300:s12  300  300      104      104    -0.0011           -0.0011   0.0288  0.0577    0.0188  -0.0076 -0.0268 0.0595      True
+ A:n600:s1  600  600      105      106    -0.0026           -0.0026   0.0381  0.0736    0.0771  -0.0076 -0.0277 0.0528      True
+ A:n600:s2  600  600      105      106    -0.0026           -0.0026   0.0407  0.0813    0.0561  -0.0075 -0.0267 0.0530      True
+A:n600:s12  600  600      106      106    -0.0000           -0.0000   0.0340  0.0849    0.0559  -0.0075 -0.0265 0.0440      True
+
+== size confounding in shipped type-B (Spearman rho / R^2 vs log nP/nQ) ==
+   nammd_agg  rho=-0.432  R2(size)=0.300
+   ks_mean    rho=+0.972  R2(size)=0.962
+   ks_max     rho=+0.898  R2(size)=0.697
+   psi_mean   rho=+0.950  R2(size)=0.887
+   raw_mmd    rho=+0.000  R2(size)=0.006
+   energy     rho=+0.885  R2(size)=0.738
+   sw1        rho=+0.972  R2(size)=0.899
+== absolute-size confounding in type-A (R^2 vs log n) ==
+   nammd_agg  R2(log n)=0.330
+   ks_mean    R2(log n)=0.813
+   ks_max     R2(log n)=0.560
+   psi_mean   R2(log n)=0.533
+   raw_mmd    R2(log n)=0.519
+   energy     R2(log n)=0.003
+   sw1        R2(log n)=0.583
+
+== verdict failure pattern by size ==
+   type-B: {80: {'sum': 3, 'count': 3}, 150: {'sum': 2, 'count': 3}, 300: {'sum': 0, 'count': 3}, 600: {'sum': 0, 'count': 3}}
+   type-A: {80: {'sum': 3, 'count': 3}, 150: {'sum': 1, 'count': 3}, 300: {'sum': 0, 'count': 3}, 600: {'sum': 0, 'count': 3}}
+
+== type-B AUC headline (the 0.94-0.97 claim) ==
+   ks_mean    B=0.943  A(equal)=0.969  delta(A-B)=+0.026
+   ks_max     B=0.914  A(equal)=0.875  delta(A-B)=-0.039
+   psi_mean   B=0.971  A(equal)=0.875  delta(A-B)=-0.096
+   sw1        B=0.971  A(equal)=0.750  delta(A-B)=-0.221
+   energy     B=0.857  A(equal)=0.375  delta(A-B)=-0.482
+   raw_mmd    B=0.429  A(equal)=0.250  delta(A-B)=-0.179
+   nammd_agg  B=0.286  A(equal)=0.375  delta(A-B)=+0.089

@@ -1,0 +1,156 @@
+{
+  "rule": {
+    "MAE_Q": "mean|pred-label| on Q anchors",
+    "MAE_P_cv": "5-fold CV MAE inside P (ridge head only)",
+    "dMAE": "MAE_Q - MAE_P_cv",
+    "keep": "dMAE <= delta, delta in {3,5,8}"
+  },
+  "official_coverage": {
+    "east_official_anchors": 58,
+    "west_official_anchors": 17,
+    "e5_pairs_with_official_Q": 4,
+    "e5_pairs_total": 21,
+    "e5_official_Q_anchors": 47,
+    "e5_ridge_Q_anchor_rows": 834
+  },
+  "e5_ridge_baseline_keep": {
+    "keep3": 8,
+    "keep5": 15,
+    "keep8": 21
+  },
+  "e5_comparable_pairs": [
+    {
+      "pair_id": 5,
+      "family": "time_adj",
+      "port": "east",
+      "q_win": "2026-08-15~2026-08-22",
+      "nQ": 22,
+      "nQ_official": 11,
+      "dMAE_ridge_full": 2.2747,
+      "dMAE_ridge_sub": 1.906,
+      "dMAE_official_sub": -0.8506,
+      "flip3": 0.0,
+      "flip5": 0.0,
+      "flip8": 0.0
+    },
+    {
+      "pair_id": 9,
+      "family": "time_gap",
+      "port": "east",
+      "q_win": "2026-08-29~2026-09-05",
+      "nQ": 13,
+      "nQ_official": 13,
+      "dMAE_ridge_full": 6.4314,
+      "dMAE_ridge_sub": 6.4314,
+      "dMAE_official_sub": -7.5009,
+      "flip3": 1.0,
+      "flip5": 1.0,
+      "flip8": 0.0
+    },
+    {
+      "pair_id": 10,
+      "family": "time_gap",
+      "port": "east",
+      "q_win": "2026-08-29~2026-09-05",
+      "nQ": 13,
+      "nQ_official": 13,
+      "dMAE_ridge_full": 0.5798,
+      "dMAE_ridge_sub": 0.5798,
+      "dMAE_official_sub": -2.1109,
+      "flip3": 0.0,
+      "flip5": 0.0,
+      "flip8": 0.0
+    },
+    {
+      "pair_id": 22,
+      "family": "cross_port",
+      "port": "('east', 'west')",
+      "q_win": "2026-06-21~2026-10-17",
+      "nQ": 249,
+      "nQ_official": 10,
+      "dMAE_ridge_full": 3.2322,
+      "dMAE_ridge_sub": 11.7889,
+      "dMAE_official_sub": 7.3065,
+      "flip3": 0.0,
+      "flip5": 0.0,
+      "flip8": 1.0
+    }
+  ],
+  "e5_comp_keep": {
+    "ridge_sub": {
+      "keep3": 2,
+      "keep5": 2,
+      "keep8": 3
+    },
+    "official": {
+      "keep3": 3,
+      "keep5": 3,
+      "keep8": 4
+    },
+    "flips": {
+      "flip3": 1,
+      "flip5": 1,
+      "flip8": 1
+    }
+  },
+  "e6": {
+    "n": 24,
+    "MAE_P_cv_original": 8.42,
+    "MAE_P_cv_reproduced": 8.419,
+    "ridge_lambda_selected": 1000.0,
+    "n_overlap_official": 31,
+    "overlap_MAE_official": 8.4559,
+    "overlap_MAE_oof_ridge": 10.4915,
+    "overlap_MAE_predct": 13.4025,
+    "head_gap": -2.0356,
+    "head_gap_predct": 2.911,
+    "ridge_keep": {
+      "keep3": 21,
+      "keep5": 23,
+      "keep8": 24
+    },
+    "official_shift_keep": {
+      "keep3": 23,
+      "keep5": 24,
+      "keep8": 24
+    },
+    "flips": {
+      "flip3": 2,
+      "flip5": 1,
+      "flip8": 0
+    }
+  },
+  "sanity": [
+    {
+      "port": "east",
+      "n_common": 24,
+      "n_pair_rows": 37,
+      "per_pair": "[{\"pair_id\": 5, \"n\": 11, \"MAE_official\": 7.8234, \"MAE_ridge\": 10.58, \"delta_ridge_minus_official\": 2.7565}, {\"pair_id\": 9, \"n\": 13, \"MAE_official\": 4.3811, \"MAE_ridge\": 18.3134, \"delta_ridge_minus_official\": 13.9324}, {\"pair_id\": 10, \"n\": 13, \"MAE_official\": 4.3811, \"MAE_ridge\": 7.0718, \"delta_ridge_minus_official\": 2.6907}]",
+      "MAE_official_pred_model": 5.9588,
+      "MAE_ridge_keep": 10.6712,
+      "MAE_official_pred_ct": 12.2079,
+      "delta_ridge_minus_official": 4.7124,
+      "delta_ridge_minus_predct": -1.5367,
+      "n_official_all": 58,
+      "MAE_official_all_anchors": 9.2878
+    },
+    {
+      "port": "west",
+      "n_common": 10,
+      "n_pair_rows": 10,
+      "per_pair": "[{\"pair_id\": 22, \"n\": 10, \"MAE_official\": 15.1535, \"MAE_ridge\": 19.6359, \"delta_ridge_minus_official\": 4.4824}]",
+      "MAE_official_pred_model": 15.1535,
+      "MAE_ridge_keep": 19.6359,
+      "MAE_official_pred_ct": 13.5706,
+      "delta_ridge_minus_official": 4.4824,
+      "delta_ridge_minus_predct": 6.0654,
+      "n_official_all": 17,
+      "MAE_official_all_anchors": 17.0801
+    }
+  ],
+  "claimed_sanity": {
+    "east": 0.47,
+    "west": 3.92,
+    "source": "E5E6_域报告 §3/§32, T0 备忘 §6"
+  }
+}

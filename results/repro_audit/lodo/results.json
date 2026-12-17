@@ -1,0 +1,575 @@
+{
+  "timing": {
+    "total_s": 7.3,
+    "read_s": 0.0,
+    "verdict_s": 0.43,
+    "lodo_s": null,
+    "bootstrap_s": null
+  },
+  "data": {
+    "percell_rows": 21600,
+    "pairs_rows": 150,
+    "typeA_pairs": 75,
+    "cells": 25,
+    "models": 9,
+    "sweep_original_s": 1853.0
+  },
+  "sigma_all": {
+    "sigma_n": {
+      "80": 0.06585402757533057,
+      "150": 0.04362448288988027,
+      "300": 0.027514165411338592,
+      "600": 0.011683810541586365
+    },
+    "sigma_tau": {
+      "80": 0.10357124401990497,
+      "150": 0.17291000675699278,
+      "300": 0.0414934948550175,
+      "600": 0.04462281005053339
+    }
+  },
+  "band_fit_all": {
+    "const": 0.8266666666666665,
+    "slope": 0.1709467588164552,
+    "intercept": 0.7313127171523893,
+    "x_train": 0.5577991075961737,
+    "r2": 0.11113321282774835
+  },
+  "band_fit_const": {
+    "const": 0.8266666666666665,
+    "slope": 0.1709467588164552,
+    "intercept": 0.7313127171523893,
+    "x_train": 0.5577991075961737,
+    "r2": 0.11113321282774835
+  },
+  "in_sample": {
+    "pred_all7": 0.36588497825780414,
+    "pred_all7_lpm": 0.34739425086352144,
+    "pred_all7_const": 0.33988525869074826,
+    "pred_arch3": 0.43149432134509697,
+    "obs_all7": 0.52,
+    "obs_arch3": 0.45454545454545453,
+    "obs_informative": 0.4074074074074074,
+    "err_all7": -0.15411502174219588,
+    "err_arch3": -0.023051133200357565,
+    "sigma_arch3_n": {
+      "80": 0.07945,
+      "150": 0.03624,
+      "300": 0.02708,
+      "600": 0.01379
+    },
+    "sigma_arch3_tau": {
+      "80": 0.04559,
+      "150": 0.08747,
+      "300": 0.04501,
+      "600": 0.05584
+    }
+  },
+  "lodo7": [
+    {
+      "heldout": "concrete",
+      "train": "airfoil,diabetes,energy,realestate,wine_red,yacht",
+      "pred": 0.35069620419907294,
+      "obs": 0.5833333333333334,
+      "diff": -0.23263712913426043,
+      "abs_err": 0.23263712913426043,
+      "n_pairs": 12,
+      "sigma_n_80": 0.05475132950092563,
+      "sigma_tau_80": 0.11171348666903766,
+      "p_band_const": 0.8095238095238095,
+      "band_slope": 0.1835334895384606
+    },
+    {
+      "heldout": "airfoil",
+      "train": "concrete,diabetes,energy,realestate,wine_red,yacht",
+      "pred": 0.47832380944397124,
+      "obs": 0.6666666666666666,
+      "diff": -0.1883428572226954,
+      "abs_err": 0.1883428572226954,
+      "n_pairs": 12,
+      "sigma_n_80": 0.06753407554331582,
+      "sigma_tau_80": 0.11045558887637194,
+      "p_band_const": 0.8253968253968255,
+      "band_slope": 0.22195217769862366
+    },
+    {
+      "heldout": "diabetes",
+      "train": "concrete,airfoil,energy,realestate,wine_red,yacht",
+      "pred": 0.2127971139756585,
+      "obs": 0.0,
+      "diff": 0.2127971139756585,
+      "abs_err": 0.2127971139756585,
+      "n_pairs": 9,
+      "sigma_n_80": 0.06681198644103117,
+      "sigma_tau_80": 0.10874237761944622,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.17619153554641956
+    },
+    {
+      "heldout": "energy",
+      "train": "concrete,airfoil,diabetes,realestate,wine_red,yacht",
+      "pred": 0.30548838190137273,
+      "obs": 0.8333333333333334,
+      "diff": -0.5278449514319606,
+      "abs_err": 0.5278449514319606,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07062477517205504,
+      "sigma_tau_80": 0.10494144394702075,
+      "p_band_const": 0.7936507936507935,
+      "band_slope": 0.21766261041490267
+    },
+    {
+      "heldout": "realestate",
+      "train": "concrete,airfoil,diabetes,energy,wine_red,yacht",
+      "pred": 0.24311706349238596,
+      "obs": 0.1111111111111111,
+      "diff": 0.13200595238127485,
+      "abs_err": 0.13200595238127485,
+      "n_pairs": 9,
+      "sigma_n_80": 0.06915375076501358,
+      "sigma_tau_80": 0.09118175910993852,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.1769604062913624
+    },
+    {
+      "heldout": "wine_red",
+      "train": "concrete,airfoil,diabetes,energy,realestate,yacht",
+      "pred": 0.4106211655385783,
+      "obs": 0.5,
+      "diff": -0.0893788344614217,
+      "abs_err": 0.0893788344614217,
+      "n_pairs": 12,
+      "sigma_n_80": 0.06376915505508542,
+      "sigma_tau_80": 0.084055038830457,
+      "p_band_const": 0.8571428571428571,
+      "band_slope": 0.1188513054742073
+    },
+    {
+      "heldout": "yacht",
+      "train": "concrete,airfoil,diabetes,energy,realestate,wine_red",
+      "pred": 0.36734984724077707,
+      "obs": 0.7777777777777778,
+      "diff": -0.4104279305370007,
+      "abs_err": 0.4104279305370007,
+      "n_pairs": 9,
+      "sigma_n_80": 0.067069101768464,
+      "sigma_tau_80": 0.11041604866072291,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.16274001491914597
+    }
+  ],
+  "lodo7_const": [
+    {
+      "heldout": "concrete",
+      "train": "airfoil,diabetes,energy,realestate,wine_red,yacht",
+      "pred": 0.35276182378665377,
+      "obs": 0.5833333333333334,
+      "diff": -0.2305715095466796,
+      "abs_err": 0.2305715095466796,
+      "n_pairs": 12,
+      "sigma_n_80": 0.05475132950092563,
+      "sigma_tau_80": 0.11171348666903766,
+      "p_band_const": 0.8095238095238095,
+      "band_slope": 0.1835334895384606
+    },
+    {
+      "heldout": "airfoil",
+      "train": "concrete,diabetes,energy,realestate,wine_red,yacht",
+      "pred": 0.4158655788062195,
+      "obs": 0.6666666666666666,
+      "diff": -0.25080108786044714,
+      "abs_err": 0.25080108786044714,
+      "n_pairs": 12,
+      "sigma_n_80": 0.06753407554331582,
+      "sigma_tau_80": 0.11045558887637194,
+      "p_band_const": 0.8253968253968255,
+      "band_slope": 0.22195217769862366
+    },
+    {
+      "heldout": "diabetes",
+      "train": "concrete,airfoil,energy,realestate,wine_red,yacht",
+      "pred": 0.2427287422616807,
+      "obs": 0.0,
+      "diff": 0.2427287422616807,
+      "abs_err": 0.2427287422616807,
+      "n_pairs": 9,
+      "sigma_n_80": 0.06681198644103117,
+      "sigma_tau_80": 0.10874237761944622,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.17619153554641956
+    },
+    {
+      "heldout": "energy",
+      "train": "concrete,airfoil,diabetes,realestate,wine_red,yacht",
+      "pred": 0.31273593660858673,
+      "obs": 0.8333333333333334,
+      "diff": -0.5205973967247466,
+      "abs_err": 0.5205973967247466,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07062477517205504,
+      "sigma_tau_80": 0.10494144394702075,
+      "p_band_const": 0.7936507936507935,
+      "band_slope": 0.21766261041490267
+    },
+    {
+      "heldout": "realestate",
+      "train": "concrete,airfoil,diabetes,energy,wine_red,yacht",
+      "pred": 0.2731479381653557,
+      "obs": 0.1111111111111111,
+      "diff": 0.1620368270542446,
+      "abs_err": 0.1620368270542446,
+      "n_pairs": 9,
+      "sigma_n_80": 0.06915375076501358,
+      "sigma_tau_80": 0.09118175910993852,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.1769604062913624
+    },
+    {
+      "heldout": "wine_red",
+      "train": "concrete,airfoil,diabetes,energy,realestate,yacht",
+      "pred": 0.40414922307481793,
+      "obs": 0.5,
+      "diff": -0.09585077692518207,
+      "abs_err": 0.09585077692518207,
+      "n_pairs": 12,
+      "sigma_n_80": 0.06376915505508542,
+      "sigma_tau_80": 0.084055038830457,
+      "p_band_const": 0.8571428571428571,
+      "band_slope": 0.1188513054742073
+    },
+    {
+      "heldout": "yacht",
+      "train": "concrete,airfoil,diabetes,energy,realestate,wine_red",
+      "pred": 0.3405157727741419,
+      "obs": 0.7777777777777778,
+      "diff": -0.4372620050036359,
+      "abs_err": 0.4372620050036359,
+      "n_pairs": 9,
+      "sigma_n_80": 0.067069101768464,
+      "sigma_tau_80": 0.11041604866072291,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.16274001491914597
+    }
+  ],
+  "lodo3": [
+    {
+      "heldout": "concrete",
+      "train": "airfoil,diabetes",
+      "pred": 0.39772034077313284,
+      "obs": 0.5833333333333334,
+      "diff": -0.18561299256020053,
+      "abs_err": 0.18561299256020053,
+      "n_pairs": 12,
+      "sigma_n_80": 0.057299144497857314,
+      "sigma_tau_80": 0.05489073420665726,
+      "p_band_const": 0.8095238095238094,
+      "band_slope": 0.18522508587813302
+    },
+    {
+      "heldout": "airfoil",
+      "train": "concrete,diabetes",
+      "pred": 0.530781479161544,
+      "obs": 0.6666666666666666,
+      "diff": -0.13588518750512268,
+      "abs_err": 0.13588518750512268,
+      "n_pairs": 12,
+      "sigma_n_80": 0.089289539097816,
+      "sigma_tau_80": 0.0466325501400516,
+      "p_band_const": 0.8571428571428571,
+      "band_slope": 0.2089595677500365
+    },
+    {
+      "heldout": "diabetes",
+      "train": "concrete,airfoil",
+      "pred": 0.31996574258900906,
+      "obs": 0.0,
+      "diff": 0.31996574258900906,
+      "abs_err": 0.31996574258900906,
+      "n_pairs": 9,
+      "sigma_n_80": 0.08764469356680497,
+      "sigma_tau_80": 0.03237278890483232,
+      "p_band_const": 0.875,
+      "band_slope": 0.14688313847099682
+    }
+  ],
+  "lodo3_const": [
+    {
+      "heldout": "concrete",
+      "train": "airfoil,diabetes",
+      "pred": 0.42681889235955983,
+      "obs": 0.5833333333333334,
+      "diff": -0.15651444097377354,
+      "abs_err": 0.15651444097377354,
+      "n_pairs": 12,
+      "sigma_n_80": 0.057299144497857314,
+      "sigma_tau_80": 0.05489073420665726,
+      "p_band_const": 0.8095238095238094,
+      "band_slope": 0.18522508587813302
+    },
+    {
+      "heldout": "airfoil",
+      "train": "concrete,diabetes",
+      "pred": 0.47240565275201585,
+      "obs": 0.6666666666666666,
+      "diff": -0.19426101391465078,
+      "abs_err": 0.19426101391465078,
+      "n_pairs": 12,
+      "sigma_n_80": 0.089289539097816,
+      "sigma_tau_80": 0.0466325501400516,
+      "p_band_const": 0.8571428571428571,
+      "band_slope": 0.2089595677500365
+    },
+    {
+      "heldout": "diabetes",
+      "train": "concrete,airfoil",
+      "pred": 0.36654291183843685,
+      "obs": 0.0,
+      "diff": 0.36654291183843685,
+      "abs_err": 0.36654291183843685,
+      "n_pairs": 9,
+      "sigma_n_80": 0.08764469356680497,
+      "sigma_tau_80": 0.03237278890483232,
+      "p_band_const": 0.875,
+      "band_slope": 0.14688313847099682
+    }
+  ],
+  "lodo5": [
+    {
+      "heldout": "concrete",
+      "train": "airfoil,diabetes,realestate,wine_red",
+      "pred": 0.3066160232795361,
+      "obs": 0.5833333333333334,
+      "diff": -0.2767173100537973,
+      "abs_err": 0.2767173100537973,
+      "n_pairs": 12,
+      "sigma_n_80": 0.05955763364802912,
+      "sigma_tau_80": 0.12641978202608037,
+      "p_band_const": 0.7619047619047619,
+      "band_slope": 0.24262767675534094
+    },
+    {
+      "heldout": "airfoil",
+      "train": "concrete,diabetes,realestate,wine_red",
+      "pred": 0.42374541688413586,
+      "obs": 0.6666666666666666,
+      "diff": -0.24292124978253077,
+      "abs_err": 0.24292124978253077,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07675823500973619,
+      "sigma_tau_80": 0.12475080081078012,
+      "p_band_const": 0.7857142857142856,
+      "band_slope": 0.2957389203620727
+    },
+    {
+      "heldout": "diabetes",
+      "train": "concrete,airfoil,realestate,wine_red",
+      "pred": 0.1837294870854064,
+      "obs": 0.0,
+      "diff": 0.1837294870854064,
+      "abs_err": 0.1837294870854064,
+      "n_pairs": 9,
+      "sigma_n_80": 0.07580443193421646,
+      "sigma_tau_80": 0.12247229755086307,
+      "p_band_const": 0.7999999999999999,
+      "band_slope": 0.21964963336759277
+    },
+    {
+      "heldout": "realestate",
+      "train": "concrete,airfoil,diabetes,wine_red",
+      "pred": 0.21045129688078004,
+      "obs": 0.1111111111111111,
+      "diff": 0.09934018576966894,
+      "abs_err": 0.09934018576966894,
+      "n_pairs": 9,
+      "sigma_n_80": 0.07889177060935368,
+      "sigma_tau_80": 0.09865736882496952,
+      "p_band_const": 0.7999999999999999,
+      "band_slope": 0.21740324688747134
+    },
+    {
+      "heldout": "wine_red",
+      "train": "concrete,airfoil,diabetes,realestate",
+      "pred": 0.361670232435479,
+      "obs": 0.5,
+      "diff": -0.13832976756452098,
+      "abs_err": 0.13832976756452098,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07176564155104968,
+      "sigma_tau_80": 0.08865653366264796,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.14468244105753103
+    }
+  ],
+  "lodo5_const": [
+    {
+      "heldout": "concrete",
+      "train": "airfoil,diabetes,realestate,wine_red",
+      "pred": 0.30563990012288617,
+      "obs": 0.5833333333333334,
+      "diff": -0.2776934332104472,
+      "abs_err": 0.2776934332104472,
+      "n_pairs": 12,
+      "sigma_n_80": 0.05955763364802912,
+      "sigma_tau_80": 0.12641978202608037,
+      "p_band_const": 0.7619047619047619,
+      "band_slope": 0.24262767675534094
+    },
+    {
+      "heldout": "airfoil",
+      "train": "concrete,diabetes,realestate,wine_red",
+      "pred": 0.3519526343111101,
+      "obs": 0.6666666666666666,
+      "diff": -0.3147140323555565,
+      "abs_err": 0.3147140323555565,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07675823500973619,
+      "sigma_tau_80": 0.12475080081078012,
+      "p_band_const": 0.7857142857142856,
+      "band_slope": 0.2957389203620727
+    },
+    {
+      "heldout": "diabetes",
+      "train": "concrete,airfoil,realestate,wine_red",
+      "pred": 0.21365369047350877,
+      "obs": 0.0,
+      "diff": 0.21365369047350877,
+      "abs_err": 0.21365369047350877,
+      "n_pairs": 9,
+      "sigma_n_80": 0.07580443193421646,
+      "sigma_tau_80": 0.12247229755086307,
+      "p_band_const": 0.7999999999999999,
+      "band_slope": 0.21964963336759277
+    },
+    {
+      "heldout": "realestate",
+      "train": "concrete,airfoil,diabetes,wine_red",
+      "pred": 0.23990879793752726,
+      "obs": 0.1111111111111111,
+      "diff": 0.12879768682641615,
+      "abs_err": 0.12879768682641615,
+      "n_pairs": 9,
+      "sigma_n_80": 0.07889177060935368,
+      "sigma_tau_80": 0.09865736882496952,
+      "p_band_const": 0.7999999999999999,
+      "band_slope": 0.21740324688747134
+    },
+    {
+      "heldout": "wine_red",
+      "train": "concrete,airfoil,diabetes,realestate",
+      "pred": 0.35391294678202323,
+      "obs": 0.5,
+      "diff": -0.14608705321797677,
+      "abs_err": 0.14608705321797677,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07176564155104968,
+      "sigma_tau_80": 0.08865653366264796,
+      "p_band_const": 0.8333333333333333,
+      "band_slope": 0.14468244105753103
+    }
+  ],
+  "lodo_5train_energy_yacht": [
+    {
+      "heldout": "energy",
+      "train": "concrete,airfoil,diabetes,realestate,wine_red",
+      "pred": 0.30115543941841294,
+      "obs": 0.8333333333333334,
+      "diff": -0.5321778939149204,
+      "abs_err": 0.5321778939149204,
+      "n_pairs": 12,
+      "sigma_n_80": 0.07288274013172752,
+      "sigma_tau_80": 0.11325850488363516,
+      "p_band_const": 0.7962962962962963,
+      "band_slope": 0.20446396494629543
+    },
+    {
+      "heldout": "yacht",
+      "train": "concrete,airfoil,diabetes,realestate,wine_red",
+      "pred": 0.3361524409299468,
+      "obs": 0.7777777777777778,
+      "diff": -0.441625336847831,
+      "abs_err": 0.441625336847831,
+      "n_pairs": 9,
+      "sigma_n_80": 0.07288274013172752,
+      "sigma_tau_80": 0.11325850488363516,
+      "p_band_const": 0.7962962962962963,
+      "band_slope": 0.20446396494629543
+    }
+  ],
+  "bootstrap": {
+    "B": 5000,
+    "seed": 20261215,
+    "pooled_point": 0.36588497825780414,
+    "pooled_ci": [
+      0.38512582738824164,
+      0.5121369359767481
+    ],
+    "pooled_ci_corrected": [
+      0.3317248795051611,
+      0.4542056914091527
+    ],
+    "pooled_boot_mean": 0.43337676091633576,
+    "pooled_boot_median": 0.42771248071482326,
+    "pooled_boot_mean_corrected": 0.3804094617171847,
+    "pooled_sd": 0.032164442671413794,
+    "all7": {
+      "n_cells": 25,
+      "point": 0.36588497825780414,
+      "boot_mean": 0.43337676091633576,
+      "boot_median": 0.42771248071482326,
+      "ci": [
+        0.38512582738824164,
+        0.5121369359767481
+      ],
+      "ci_corrected": [
+        0.3317248795051611,
+        0.4542056914091527
+      ],
+      "boot_mean_corrected": 0.3804094617171847,
+      "covers_point": false,
+      "covers_point_corrected": true
+    },
+    "archived3": {
+      "n_cells": 11,
+      "point": 0.43149432134509697,
+      "boot_mean": 0.5166540574062021,
+      "boot_median": 0.5136160143364746,
+      "ci": [
+        0.43616793818567556,
+        0.6104156831616916
+      ],
+      "ci_corrected": [
+        0.3763477967355927,
+        0.5605138651987832
+      ],
+      "boot_mean_corrected": 0.45922220955984233,
+      "covers_point": false,
+      "covers_point_corrected": true
+    },
+    "informative5": {
+      "n_cells": 18,
+      "point": 0.3295577617172817,
+      "boot_mean": 0.39593696890696073,
+      "boot_median": 0.39109858623194516,
+      "ci": [
+        0.34437323679361737,
+        0.47463198530799716
+      ],
+      "ci_corrected": [
+        0.2947737450262362,
+        0.42406379998975524
+      ],
+      "boot_mean_corrected": 0.34759630099224215,
+      "covers_point": false,
+      "covers_point_corrected": true
+    },
+    "obs_all7": 0.52,
+    "obs_arch3": 0.45454545454545453,
+    "obs_informative": 0.4074074074074074,
+    "covers_obs": false,
+    "covers_obs_corrected": false,
+    "covers_arch3": true,
+    "covers_arch3_corrected": true,
+    "cell_cover_rate": 0.2,
+    "cell_cover_rate_corrected": 0.16
+  }
+}

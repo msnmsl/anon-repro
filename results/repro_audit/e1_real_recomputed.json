@@ -1,0 +1,7 @@
+{
+  "all_ok": true,
+  "rows_checked": 8,
+  "max_abs_d_icc": 9.99422766767566e-13,
+  "max_abs_d_deff": 3.807087978202617e-11,
+  "note": "slag excluded: its feature table is not distributed"
+}

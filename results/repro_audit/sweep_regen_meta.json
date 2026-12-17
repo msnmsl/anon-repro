@@ -1,0 +1,34 @@
+{
+  "concrete": {
+    "n_full": 1030,
+    "sha256": "d2f93c0b535b950326d30195e7117c9d6d9f26697f54e0f24a3ca8351c5a5b42",
+    "sizes": [
+      80,
+      150,
+      300,
+      600,
+      1030
+    ]
+  },
+  "airfoil": {
+    "n_full": 1503,
+    "sha256": "484560f12a520526e994a2f55c15e167eda38acbe5b0e12aa1aca3a823895957",
+    "sizes": [
+      80,
+      150,
+      300,
+      600,
+      1503
+    ]
+  },
+  "diabetes": {
+    "n_full": 442,
+    "sha256": "135d59d2ba53179fee4520a6e1e6d6b7b92c8b5beeede48bead69b4a74d61f77",
+    "sizes": [
+      80,
+      150,
+      300,
+      442
+    ]
+  }
+}

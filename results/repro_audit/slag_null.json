@@ -1,0 +1,227 @@
+{
+  "n_cells": 12,
+  "n_pairs": 12,
+  "n_clusters": 4,
+  "full_size_cells_identical_across_subseed": {
+    "slag": true
+  },
+  "empirical": {
+    "best": 1.0,
+    "band": 1.0,
+    "tau": 1.0,
+    "joint": 1.0
+  },
+  "closed_form": {
+    "best": 0.9170512738856667,
+    "band": 1.0,
+    "tau": 0.9800720250829729,
+    "joint": 0.9019638243100898
+  },
+  "se_binomial": 0.0,
+  "se_cluster_by_n": 0.0,
+  "ci95_cluster": [
+    1.0,
+    1.0
+  ],
+  "ci95_binomial": [
+    1.0,
+    1.0
+  ],
+  "per_n": {
+    "300": {
+      "n_pairs": 3,
+      "keep_best": 1.0,
+      "keep_band": 1.0,
+      "keep_tau": 1.0,
+      "keep_all": 1.0
+    },
+    "600": {
+      "n_pairs": 3,
+      "keep_best": 1.0,
+      "keep_band": 1.0,
+      "keep_tau": 1.0,
+      "keep_all": 1.0
+    },
+    "900": {
+      "n_pairs": 3,
+      "keep_best": 1.0,
+      "keep_band": 1.0,
+      "keep_tau": 1.0,
+      "keep_all": 1.0
+    },
+    "1500": {
+      "n_pairs": 3,
+      "keep_best": 1.0,
+      "keep_band": 1.0,
+      "keep_tau": 1.0,
+      "keep_all": 1.0
+    }
+  },
+  "pairs": [
+    {
+      "dataset": "slag",
+      "n": 300,
+      "pair": "01",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 300,
+      "pair": "02",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 300,
+      "pair": "12",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 600,
+      "pair": "01",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 600,
+      "pair": "02",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 600,
+      "pair": "12",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 900,
+      "pair": "01",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 900,
+      "pair": "02",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 900,
+      "pair": "12",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 1500,
+      "pair": "01",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 1500,
+      "pair": "02",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    {
+      "dataset": "slag",
+      "n": 1500,
+      "pair": "12",
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    }
+  ],
+  "cell_pred": [
+    {
+      "dataset": "slag",
+      "n": 300,
+      "d12": 0.02516545956897054,
+      "sigma_n": 0.03363697729989074,
+      "sigma_tau": 0.03830400039248599,
+      "p_best": 0.7016045562636718,
+      "p_band": 1.0,
+      "p_tau": 0.9351134553787217,
+      "p_joint": 0.6560798609171768
+    },
+    {
+      "dataset": "slag",
+      "n": 600,
+      "d12": 0.04675745939596371,
+      "sigma_n": 0.017887049269093562,
+      "sigma_tau": 0.01253792722987044,
+      "p_best": 0.9677281334662122,
+      "p_band": 1.0,
+      "p_tau": 0.9999999829695116,
+      "p_joint": 0.9677281169853296
+    },
+    {
+      "dataset": "slag",
+      "n": 900,
+      "d12": 0.058097948491498075,
+      "sigma_n": 0.013449911048332949,
+      "sigma_tau": 0.019152000196243038,
+      "p_best": 0.9988724566797902,
+      "p_band": 1.0,
+      "p_tau": 0.9997775707584131,
+      "p_joint": 0.9986502782368089
+    },
+    {
+      "dataset": "slag",
+      "n": 1500,
+      "d12": 0.06157620542836187,
+      "sigma_n": 0.008178856445255038,
+      "sigma_tau": 0.02895510264498233,
+      "p_best": 0.9999999491329927,
+      "p_band": 1.0,
+      "p_tau": 0.985397091225245,
+      "p_joint": 0.985397041101044
+    }
+  ],
+  "public": {
+    "n_pairs": 33,
+    "joint": 0.45454545454545453,
+    "se_binomial": 0.08667841720414475,
+    "se_cluster_by_dataset_n": 0.13477804827698647,
+    "n_clusters": 11
+  },
+  "fisher_two_sided_p": 0.0011690091995791014,
+  "clopper_pearson_lower95": 0.7353515306029488,
+  "p_all_keeps_under_closed_form": 0.24389575561222004,
+  "diff_slag_minus_public": 0.5454545454545454
+}

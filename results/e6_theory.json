@@ -1,0 +1,129 @@
+{
+  "T1_nonidentifiability": [
+    {
+      "pair": "linear_vs_zero",
+      "gamma": 1.1690125004551546,
+      "s_Q_A": -1.1690125004551546,
+      "s_Q_B": 1.1690125004551546,
+      "signs_opposite": true,
+      "equal_margins": true,
+      "verdict_flips": true
+    },
+    {
+      "pair": "linear_vs_neg",
+      "gamma": 3.291820635449667,
+      "s_Q_A": -3.291820635449667,
+      "s_Q_B": 3.291820635449667,
+      "signs_opposite": true,
+      "equal_margins": true,
+      "verdict_flips": true
+    },
+    {
+      "pair": "nonlinear_pair",
+      "gamma": 0.3699116445303867,
+      "s_Q_A": -0.3699116445303867,
+      "s_Q_B": 0.3699116445303867,
+      "signs_opposite": true,
+      "equal_margins": true,
+      "verdict_flips": true
+    }
+  ],
+  "T1_minimax": {
+    "worst_case_error": 1.0,
+    "mixture_lower_bound": 0.5
+  },
+  "T2_sharpness": [
+    {
+      "case": "covariate_only",
+      "lhs": 1.36,
+      "rhs": 1.36,
+      "gap": 0.0
+    },
+    {
+      "case": "concept_only",
+      "lhs": 0.6,
+      "rhs": 0.6,
+      "gap": 0.0
+    },
+    {
+      "case": "same_sign_combined",
+      "lhs": 1.96,
+      "rhs": 1.96,
+      "gap": 0.0
+    },
+    {
+      "case": "opposite_sign_combined",
+      "lhs": 0.7600000000000001,
+      "rhs": 1.96,
+      "gap": 1.1999999999999997
+    }
+  ],
+  "T3_coverage_invariance": {
+    "alpha": 0.1,
+    "rows": [
+      {
+        "k": 3,
+        "score": "constant_zero",
+        "coverage": 0.74925,
+        "ceiling": 0.75,
+        "abs_dev": 0.0007500000000000284
+      },
+      {
+        "k": 3,
+        "score": "linear_0.5z",
+        "coverage": 0.75015,
+        "ceiling": 0.75,
+        "abs_dev": 0.00014999999999998348
+      },
+      {
+        "k": 3,
+        "score": "misspecified",
+        "coverage": 0.753225,
+        "ceiling": 0.75,
+        "abs_dev": 0.0032250000000000334
+      },
+      {
+        "k": 5,
+        "score": "constant_zero",
+        "coverage": 0.836175,
+        "ceiling": 0.8333333333333334,
+        "abs_dev": 0.0028416666666666313
+      },
+      {
+        "k": 5,
+        "score": "linear_0.5z",
+        "coverage": 0.830825,
+        "ceiling": 0.8333333333333334,
+        "abs_dev": 0.0025083333333333346
+      },
+      {
+        "k": 5,
+        "score": "misspecified",
+        "coverage": 0.837025,
+        "ceiling": 0.8333333333333334,
+        "abs_dev": 0.0036916666666666487
+      },
+      {
+        "k": 10,
+        "score": "constant_zero",
+        "coverage": 0.90945,
+        "ceiling": 0.9090909090909091,
+        "abs_dev": 0.00035909090909092
+      },
+      {
+        "k": 10,
+        "score": "linear_0.5z",
+        "coverage": 0.90945,
+        "ceiling": 0.9090909090909091,
+        "abs_dev": 0.00035909090909092
+      },
+      {
+        "k": 10,
+        "score": "misspecified",
+        "coverage": 0.909825,
+        "ceiling": 0.9090909090909091,
+        "abs_dev": 0.0007340909090909342
+      }
+    ]
+  }
+}

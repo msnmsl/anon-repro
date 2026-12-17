@@ -1,0 +1,146 @@
+{
+  "0.02": {
+    "delta": 0.02,
+    "n_conditions": 35,
+    "n_viol": 7,
+    "n_keep": 28,
+    "eps_star": 0.1147325982060543,
+    "min_nammd_violator": "downscale_0.25",
+    "min_dmae_violator": "color_temp_0.92",
+    "n_admit": 27,
+    "retention": 0.7714285714285715,
+    "n_keep_admitted": 26,
+    "precision_keep_given_admit": 0.9629629629629629,
+    "n_safe_rejected": 2,
+    "n_viol_admitted": 1,
+    "all_safe_admitted": false,
+    "alt_eps_all_safe_plus_boundary": 0.1263232321423873,
+    "alt_n_admit": 29,
+    "alt_retention": 0.8285714285714286,
+    "spearman_rho": 0.8736694677871149,
+    "spearman_p": 7.389188441496864e-12,
+    "violators": [
+      {
+        "condition": "noise_sigma_20",
+        "delta_sample_mae": 0.0970679545402526,
+        "nammd_mean": 0.2175642138080925
+      },
+      {
+        "condition": "background_darkgray",
+        "delta_sample_mae": 0.0623373918099836,
+        "nammd_mean": 0.2133984099943105
+      },
+      {
+        "condition": "background_steel",
+        "delta_sample_mae": 0.0489249324798583,
+        "nammd_mean": 0.2334962830949529
+      },
+      {
+        "condition": "blur_radius_4",
+        "delta_sample_mae": 0.0322792744636535,
+        "nammd_mean": 0.2019405863523259
+      },
+      {
+        "condition": "background_gray",
+        "delta_sample_mae": 0.0301667094230651,
+        "nammd_mean": 0.1777762814305631
+      },
+      {
+        "condition": "downscale_0.25",
+        "delta_sample_mae": 0.0204214138334447,
+        "nammd_mean": 0.1147325982060543
+      },
+      {
+        "condition": "color_temp_0.92",
+        "delta_sample_mae": 0.0203518150069496,
+        "nammd_mean": 0.1510490584092581
+      }
+    ]
+  },
+  "0.03": {
+    "delta": 0.03,
+    "n_conditions": 35,
+    "n_viol": 5,
+    "n_keep": 30,
+    "eps_star": 0.1777762814305631,
+    "min_nammd_violator": "background_gray",
+    "min_dmae_violator": "background_gray",
+    "n_admit": 31,
+    "retention": 0.8857142857142857,
+    "n_keep_admitted": 30,
+    "precision_keep_given_admit": 0.967741935483871,
+    "n_safe_rejected": 0,
+    "n_viol_admitted": 1,
+    "all_safe_admitted": true,
+    "alt_eps_all_safe_plus_boundary": 0.1777762814305631,
+    "alt_n_admit": 31,
+    "alt_retention": 0.8857142857142857,
+    "spearman_rho": 0.8736694677871149,
+    "spearman_p": 7.389188441496864e-12,
+    "violators": [
+      {
+        "condition": "noise_sigma_20",
+        "delta_sample_mae": 0.0970679545402526,
+        "nammd_mean": 0.2175642138080925
+      },
+      {
+        "condition": "background_darkgray",
+        "delta_sample_mae": 0.0623373918099836,
+        "nammd_mean": 0.2133984099943105
+      },
+      {
+        "condition": "background_steel",
+        "delta_sample_mae": 0.0489249324798583,
+        "nammd_mean": 0.2334962830949529
+      },
+      {
+        "condition": "blur_radius_4",
+        "delta_sample_mae": 0.0322792744636535,
+        "nammd_mean": 0.2019405863523259
+      },
+      {
+        "condition": "background_gray",
+        "delta_sample_mae": 0.0301667094230651,
+        "nammd_mean": 0.1777762814305631
+      }
+    ]
+  },
+  "0.04": {
+    "delta": 0.04,
+    "n_conditions": 35,
+    "n_viol": 3,
+    "n_keep": 32,
+    "eps_star": 0.2133984099943105,
+    "min_nammd_violator": "background_darkgray",
+    "min_dmae_violator": "background_steel",
+    "n_admit": 33,
+    "retention": 0.9428571428571428,
+    "n_keep_admitted": 32,
+    "precision_keep_given_admit": 0.9696969696969697,
+    "n_safe_rejected": 0,
+    "n_viol_admitted": 1,
+    "all_safe_admitted": true,
+    "alt_eps_all_safe_plus_boundary": 0.2133984099943105,
+    "alt_n_admit": 33,
+    "alt_retention": 0.9428571428571428,
+    "spearman_rho": 0.8736694677871149,
+    "spearman_p": 7.389188441496864e-12,
+    "violators": [
+      {
+        "condition": "noise_sigma_20",
+        "delta_sample_mae": 0.0970679545402526,
+        "nammd_mean": 0.2175642138080925
+      },
+      {
+        "condition": "background_darkgray",
+        "delta_sample_mae": 0.0623373918099836,
+        "nammd_mean": 0.2133984099943105
+      },
+      {
+        "condition": "background_steel",
+        "delta_sample_mae": 0.0489249324798583,
+        "nammd_mean": 0.2334962830949529
+      }
+    ]
+  }
+}

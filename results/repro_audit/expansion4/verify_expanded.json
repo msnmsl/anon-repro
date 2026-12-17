@@ -1,0 +1,258 @@
+{
+  "percell": {
+    "concrete": {
+      "n_full": 1030,
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1030
+      ],
+      "rows": 3375,
+      "rows_per_cell": [
+        225
+      ]
+    },
+    "airfoil": {
+      "n_full": 1503,
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1503
+      ],
+      "rows": 3375,
+      "rows_per_cell": [
+        225
+      ]
+    },
+    "diabetes": {
+      "n_full": 442,
+      "sizes": [
+        80,
+        150,
+        300,
+        442
+      ],
+      "rows": 2700,
+      "rows_per_cell": [
+        225
+      ]
+    },
+    "energy": {
+      "n_full": 768,
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        768
+      ],
+      "rows": 3375,
+      "rows_per_cell": [
+        225
+      ]
+    },
+    "wine_red": {
+      "n_full": 1599,
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1599
+      ],
+      "rows": 3375,
+      "rows_per_cell": [
+        225
+      ]
+    },
+    "realestate": {
+      "n_full": 414,
+      "sizes": [
+        80,
+        150,
+        300,
+        414
+      ],
+      "rows": 2700,
+      "rows_per_cell": [
+        225
+      ]
+    },
+    "yacht": {
+      "n_full": 308,
+      "sizes": [
+        80,
+        150,
+        300,
+        308
+      ],
+      "rows": 2700,
+      "rows_per_cell": [
+        225
+      ]
+    }
+  },
+  "pairs": {
+    "concrete": {
+      "n_A": 12,
+      "n_B": 12,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3,
+        "600": 3
+      },
+      "B_expected": 12,
+      "A_expected": 12,
+      "flag_and_ok": true
+    },
+    "airfoil": {
+      "n_A": 12,
+      "n_B": 12,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3,
+        "600": 3
+      },
+      "B_expected": 12,
+      "A_expected": 12,
+      "flag_and_ok": true
+    },
+    "diabetes": {
+      "n_A": 9,
+      "n_B": 9,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3
+      },
+      "B_expected": 9,
+      "A_expected": 9,
+      "flag_and_ok": true
+    },
+    "energy": {
+      "n_A": 12,
+      "n_B": 12,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3,
+        "600": 3
+      },
+      "B_expected": 12,
+      "A_expected": 12,
+      "flag_and_ok": true
+    },
+    "wine_red": {
+      "n_A": 12,
+      "n_B": 12,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3,
+        "600": 3
+      },
+      "B_expected": 12,
+      "A_expected": 12,
+      "flag_and_ok": true
+    },
+    "realestate": {
+      "n_A": 9,
+      "n_B": 9,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3
+      },
+      "B_expected": 9,
+      "A_expected": 9,
+      "flag_and_ok": true
+    },
+    "yacht": {
+      "n_A": 9,
+      "n_B": 9,
+      "A_per_n": {
+        "80": 3,
+        "150": 3,
+        "300": 3
+      },
+      "B_expected": 9,
+      "A_expected": 9,
+      "flag_and_ok": true
+    }
+  },
+  "archived": {
+    "w1_pairs.csv": {
+      "sha256": "a1cfc8fd8d4521e4a1a4cb924216bf8bd50b05df739b8736a3d0d73c65d0f6e5",
+      "bytes": 10756,
+      "mtime_utc": "2026-10-30T01:48:45.706023Z"
+    },
+    "sweep_percell.csv": {
+      "sha256": "845db651864ab960c6fd3243e1e05c9418757fd96a45ca1c2fc7cfe15505fb6a",
+      "bytes": 419375,
+      "mtime_utc": "2026-12-13T11:01:30.257832Z"
+    },
+    "nb_public_cell_tstats.csv": {
+      "sha256": "534ca81e60e0756085ab3fbc58d490476ae737dd01c68c5a232edbcc3910d897",
+      "bytes": 23232,
+      "mtime_utc": "2026-12-13T10:31:16.393761Z"
+    },
+    "NEW:sweep_percell_expanded.csv": {
+      "sha256": "39f19bc38389b5fc68910880761e85920836b159193365264e5170765b29cdaf",
+      "bytes": 955657
+    },
+    "NEW:w1_pairs_expanded.csv": {
+      "sha256": "242cfbe909576cb403a8bba6e9613d70cca423e8c20202a241626ac691ef4ef5",
+      "bytes": 23700
+    },
+    "NEW:stats_expanded.json": {
+      "sha256": "f7bbad7c8e062d4085f445c2d050151740cbdd2c0861b2f54fca196d91482905",
+      "bytes": 9622
+    }
+  },
+  "contract": {
+    "percell_shape": [
+      21600,
+      7
+    ],
+    "pairs_shape": [
+      150,
+      20
+    ],
+    "percell_missing": 0,
+    "pairs_missing": 0,
+    "percell_dup_keys": 0,
+    "pairs_dup_keys": 0,
+    "n_dataset_size_cells": 32,
+    "rows_per_cell": [
+      225
+    ],
+    "models_per_cell": [
+      9
+    ],
+    "datasets": [
+      "airfoil",
+      "concrete",
+      "diabetes",
+      "energy",
+      "realestate",
+      "wine_red",
+      "yacht"
+    ]
+  },
+  "pair_verdict_recompute": {
+    "n_checked": 75,
+    "n_mismatch": 0,
+    "examples": []
+  },
+  "typeB_verdict_recompute": {
+    "n_checked": 75,
+    "n_mismatch": 0,
+    "examples": []
+  }
+}

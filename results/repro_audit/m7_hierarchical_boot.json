@@ -1,0 +1,113 @@
+{
+  "n_conditions": 35,
+  "n_physical_samples": 11,
+  "B": 2000,
+  "seed": 20261210,
+  "recompute_check": {
+    "max_abs_diff_nammd": 0.0006580000971968814,
+    "max_abs_diff_absdMAE": 1.0408340855860843e-16
+  },
+  "rho_observed_paper": 0.8736694677871149,
+  "rho_observed_recomputed": 0.8689075630252102,
+  "joint_recompute_cluster_bootstrap": {
+    "mean": 0.8111369747899162,
+    "median": 0.8217086834733895,
+    "sd": 0.07587817817799831,
+    "ci95": [
+      0.6277240896358544,
+      0.919887955182073
+    ],
+    "frac_positive": 1.0
+  },
+  "old_fixed_d_cluster_bootstrap": {
+    "mean": 0.8178889355742299,
+    "median": 0.8287114845938377,
+    "sd": 0.07296966210804383,
+    "ci95": [
+      0.6341176470588236,
+      0.9196148459383754
+    ],
+    "frac_positive": 1.0
+  },
+  "grouped_permutation_within_physical_sample": {
+    "null": "condition labels of per-sample error inflation shuffled inside each of the 11 physical samples; d held fixed",
+    "B": 20000,
+    "p": 4.999750012499375e-05,
+    "null_rho_distribution": {
+      "mean": 6.90056022408962e-05,
+      "median": 0.001680672268907563,
+      "sd": 0.17059904351919397,
+      "ci95": [
+        -0.33305322128851544,
+        0.33193277310924374
+      ],
+      "frac_positive": 0.50355
+    },
+    "role": "PRIMARY grouped permutation; null centred near 0, a genuine no-association test"
+  },
+  "grouped_permutation_within_sample_and_family": {
+    "null": "condition labels shuffled inside each physical sample and inside each perturbation family",
+    "B": 20000,
+    "p": 4.999750012499375e-05,
+    "null_rho_distribution": {
+      "mean": 0.5693127591036414,
+      "median": 0.5708683473389355,
+      "sd": 0.079295226227874,
+      "ci95": [
+        0.4081162464985995,
+        0.7184873949579832
+      ],
+      "frac_positive": 1.0
+    }
+  },
+  "grouped_permutation_independent_cluster_draws": {
+    "null": "d from cluster draw b paired with e from independent cluster draw b+B/2",
+    "B": 2000,
+    "p_vs_paper_rho": 0.19290354822588707,
+    "p_vs_recomputed_rho": 0.21639180409795103,
+    "null_rho_distribution": {
+      "mean": 0.8086247899159665,
+      "median": 0.819607843137255,
+      "sd": 0.07492208613408144,
+      "ci95": [
+        0.6243277310924371,
+        0.9156862745098039
+      ],
+      "frac_positive": 1.0
+    },
+    "role": "DIAGNOSTIC only; condition-level signal survives independent resampling so null rho centres near observed rho, NOT near 0. Tests sample-level coupling beyond condition means, not no-association. The earlier p=0.216 used the recomputed rho (0.8689) as threshold; both p values are non-significant and do NOT contradict distance-tracks-inflation."
+  },
+  "family_stratified_permutation": {
+    "B": 20000,
+    "p": 4.999750012499375e-05,
+    "null_rho_distribution": {
+      "mean": 0.5366235154061626,
+      "median": 0.534453781512605,
+      "sd": 0.0862498183472726,
+      "ci95": [
+        0.37590336134453783,
+        0.7075630252100841
+      ],
+      "frac_positive": 1.0
+    },
+    "families": {
+      "photometric": 12,
+      "sensor": 12,
+      "geometric": 8,
+      "background": 3
+    }
+  },
+  "family_cluster_bootstrap": {
+    "B": 2000,
+    "mean": 0.8419037167499518,
+    "median": 0.8597827620256737,
+    "sd": 0.08381032709386654,
+    "ci95": [
+      0.6098454027664769,
+      0.9541409993155373
+    ],
+    "frac_positive": 1.0
+  },
+  "conclusion_ci_excludes_zero": true,
+  "runtime_sec": 136.26027846336365
+}

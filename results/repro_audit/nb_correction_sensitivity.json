@@ -1,0 +1,558 @@
+{
+  "version": "v2 (2026-12-13, review13 Q1: band direction corrected)",
+  "constants": {
+    "K": 5,
+    "T_SUM": 3.7174096824423772,
+    "t_crit_4df": 2.7764451051977987,
+    "t_crit_4df_NB": 4.164667657796699,
+    "nb_variance_factor": 2.25,
+    "nb_se_factor": 1.5,
+    "band_rule_orig": "|t| <= t_crit(4df)",
+    "band_rule_NB": "|t|/1.5 <= t_crit(4df)  [equivalently |t| <= t_crit*1.5 = 4.1647] -- WIDER band, band_NB >= band_orig",
+    "band_rule_NB_superseded": "v1 wrote |t| <= t_crit/1.5 = 1.8514 (STRICTER): sign of the SE rescaling inverted, all v1 NB band results void",
+    "delta_rule": "Delta* = T_SUM*med_sd/sqrt(5); x1.5 under NB (0.109 -> 0.1635)",
+    "max_band_possible": 9
+  },
+  "superseded": {
+    "band_rule_NB": "|t|/1.5 <= t_crit(4df)  [equivalently |t| <= t_crit/1.5]",
+    "public_floor_nb_interval": [
+      0.42424242424242425,
+      0.5151515151515151
+    ],
+    "monotonicity": "band_NB <= band_orig (wrong: this is the stricter reading)",
+    "note": "All v1 NB numbers were produced with the inverted criterion. They are reported here only for the record and must not be cited. The slag controls happen to be invariant, so those two numbers (0.917, 12/12) stand."
+  },
+  "public_floor": {
+    "definition": "33 type-A same-size re-run pairs; keep_all = keep_best & keep_band(|dband|<=1) & keep_tau(|dtau|<=0.10)",
+    "orig_point": {
+      "keep_best": 0.6666666666666666,
+      "keep_band": 0.8484848484848485,
+      "keep_tau": 0.7575757575757576,
+      "keep_all": 0.45454545454545453
+    },
+    "orig_n_kept": 15,
+    "nb_exact": {
+      "mode": "exact recomputation from the archived per-cell table",
+      "cell_table": "sweep_percell.csv",
+      "cell_table_sha256": "845db651864ab960c6fd3243e1e05c9418757fd96a45ca1c2fc7cfe15505fb6a",
+      "cell_table_shipped_in_supplement": true,
+      "archive_reproduction": {
+        "pairs_matched": 33,
+        "of": 33,
+        "cells": 42,
+        "models_per_cell": 9
+      },
+      "component_rates": {
+        "best": 0.6666666666666666,
+        "band": 0.8484848484848485,
+        "tau": 0.7575757575757576,
+        "all": 0.48484848484848486
+      },
+      "n_kept": 16,
+      "point": 0.48484848484848486,
+      "delta_vs_orig_pp": 3.030303030303033,
+      "band_mean_orig": 2.393939393939394,
+      "band_mean_nb": 3.090909090909091,
+      "band_max_orig": 7,
+      "band_max_nb": 7,
+      "cell_band_monotone_check": {
+        "cells": 42,
+        "nb_gt_orig": 19,
+        "nb_eq_orig": 23,
+        "nb_lt_orig": 0,
+        "verdict": "consistent with band_NB >= band_orig; a single nb<orig cell would falsify the corrected reading"
+      },
+      "pairs_band_pass_to_fail": 3,
+      "pairs_band_fail_to_pass": 3,
+      "pairs_keep_all_gained": 1,
+      "pairs_keep_all_lost": 0,
+      "swinging_pairs": [
+        {
+          "dataset": "concrete",
+          "n": 80,
+          "pair": "12",
+          "band_orig_P": 3,
+          "band_orig_Q": 1,
+          "band_nb_P": 3,
+          "band_nb_Q": 2,
+          "keep_band_orig": false,
+          "keep_band_nb": true
+        },
+        {
+          "dataset": "airfoil",
+          "n": 80,
+          "pair": "01",
+          "band_orig_P": 4,
+          "band_orig_Q": 5,
+          "band_nb_P": 5,
+          "band_nb_Q": 7,
+          "keep_band_orig": true,
+          "keep_band_nb": false
+        },
+        {
+          "dataset": "diabetes",
+          "n": 80,
+          "pair": "02",
+          "band_orig_P": 7,
+          "band_orig_Q": 3,
+          "band_nb_P": 7,
+          "band_nb_Q": 7,
+          "keep_band_orig": false,
+          "keep_band_nb": true
+        },
+        {
+          "dataset": "diabetes",
+          "n": 80,
+          "pair": "12",
+          "band_orig_P": 7,
+          "band_orig_Q": 3,
+          "band_nb_P": 7,
+          "band_nb_Q": 7,
+          "keep_band_orig": false,
+          "keep_band_nb": true
+        },
+        {
+          "dataset": "diabetes",
+          "n": 300,
+          "pair": "01",
+          "band_orig_P": 2,
+          "band_orig_Q": 3,
+          "band_nb_P": 2,
+          "band_nb_Q": 5,
+          "keep_band_orig": true,
+          "keep_band_nb": false
+        },
+        {
+          "dataset": "diabetes",
+          "n": 300,
+          "pair": "02",
+          "band_orig_P": 2,
+          "band_orig_Q": 3,
+          "band_nb_P": 2,
+          "band_nb_Q": 4,
+          "keep_band_orig": true,
+          "keep_band_nb": false
+        }
+      ],
+      "cluster_se": {
+        "se": 0.13917312942977922,
+        "ci95": [
+          0.21212121212121213,
+          0.7575757575757576
+        ]
+      },
+      "derived_tstat_export": {
+        "cells": 42,
+        "models_wo_best_per_cell": 8,
+        "file": "nb_public_cell_tstats.csv",
+        "reproduces_all_band_counts": true
+      },
+      "fisher_vs_slag_null_12_of_12": {
+        "table": [
+          [
+            16,
+            17
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "odds_ratio": 0.0,
+        "p_two_sided": 0.0013256532049259757
+      },
+      "per_cell": [
+        {
+          "dataset": "airfoil",
+          "n": 80,
+          "pairs": 3,
+          "keep_all_orig": 0,
+          "keep_all_nb": 0,
+          "band_orig_mean": 4.333333333333333,
+          "band_nb_mean": 5.666666666666667
+        },
+        {
+          "dataset": "airfoil",
+          "n": 150,
+          "pairs": 3,
+          "keep_all_orig": 2,
+          "keep_all_nb": 2,
+          "band_orig_mean": 1.0,
+          "band_nb_mean": 1.6666666666666667
+        },
+        {
+          "dataset": "airfoil",
+          "n": 300,
+          "pairs": 3,
+          "keep_all_orig": 3,
+          "keep_all_nb": 3,
+          "band_orig_mean": 1.0,
+          "band_nb_mean": 2.0
+        },
+        {
+          "dataset": "airfoil",
+          "n": 600,
+          "pairs": 3,
+          "keep_all_orig": 3,
+          "keep_all_nb": 3,
+          "band_orig_mean": 1.0,
+          "band_nb_mean": 1.0
+        },
+        {
+          "dataset": "concrete",
+          "n": 80,
+          "pairs": 3,
+          "keep_all_orig": 2,
+          "keep_all_nb": 3,
+          "band_orig_mean": 2.3333333333333335,
+          "band_nb_mean": 3.0
+        },
+        {
+          "dataset": "concrete",
+          "n": 150,
+          "pairs": 3,
+          "keep_all_orig": 0,
+          "keep_all_nb": 0,
+          "band_orig_mean": 2.0,
+          "band_nb_mean": 3.6666666666666665
+        },
+        {
+          "dataset": "concrete",
+          "n": 300,
+          "pairs": 3,
+          "keep_all_orig": 3,
+          "keep_all_nb": 3,
+          "band_orig_mean": 1.6666666666666667,
+          "band_nb_mean": 2.0
+        },
+        {
+          "dataset": "concrete",
+          "n": 600,
+          "pairs": 3,
+          "keep_all_orig": 2,
+          "keep_all_nb": 2,
+          "band_orig_mean": 1.0,
+          "band_nb_mean": 1.0
+        },
+        {
+          "dataset": "diabetes",
+          "n": 80,
+          "pairs": 3,
+          "keep_all_orig": 0,
+          "keep_all_nb": 0,
+          "band_orig_mean": 7.0,
+          "band_nb_mean": 7.0
+        },
+        {
+          "dataset": "diabetes",
+          "n": 150,
+          "pairs": 3,
+          "keep_all_orig": 0,
+          "keep_all_nb": 0,
+          "band_orig_mean": 4.0,
+          "band_nb_mean": 5.333333333333333
+        },
+        {
+          "dataset": "diabetes",
+          "n": 300,
+          "pairs": 3,
+          "keep_all_orig": 0,
+          "keep_all_nb": 0,
+          "band_orig_mean": 2.3333333333333335,
+          "band_nb_mean": 3.0
+        }
+      ]
+    },
+    "bound_fallback": {
+      "mode": "used only when the per-cell table is unavailable; one-sided, needs no restricted data",
+      "upper": 0.5151515151515151,
+      "upper_kept": 17,
+      "lower": null,
+      "lower_note": "no non-trivial lower bound: band_NB >= band_orig pushes every cell toward the 9-model ceiling, which COMPRESSES band gaps, so a pair that fails keep_band now may pass under NB and vice versa; nothing is forced either way at pair level",
+      "why_only_one_sided": [
+        "band_NB in [band_orig, 9] is an interval, so |db|_NB is only bounded by 9-min(band_P,band_Q)",
+        "forced PASS needs min(band_P, band_Q) >= 8 (ceiling minus tolerance); no pair here has band >= 8, so no pair is guaranteed",
+        "forced FAIL is impossible: both cells can reach 9, so gap 0 is always feasible, and gap<=1 with it",
+        "hence keep_band is data-dependent for all 33 pairs and keep_all_NB <= keep_best & keep_tau is all monotonicity gives"
+      ]
+    },
+    "band_mean_orig": 2.393939393939394,
+    "orig_cluster_se": {
+      "se": 0.13115539022285494,
+      "ci95": [
+        0.21212121212121213,
+        0.696969696969697
+      ]
+    },
+    "raw_percell_shipped": true,
+    "nb_interval": {
+      "status": "exact point estimate (not an interval)",
+      "exact_point": 0.48484848484848486,
+      "exact_n_kept": 16,
+      "upper_bound_without_percell_table": 0.5151515151515151,
+      "lower": null,
+      "supersedes": [
+        0.42424242424242425,
+        0.5151515151515151
+      ]
+    },
+    "by_cell": [
+      {
+        "dataset": "airfoil",
+        "n": 80,
+        "pairs": 3,
+        "max_band": 5,
+        "kept_orig": 0,
+        "upper_nb": 1,
+        "kept_nb_exact": 0
+      },
+      {
+        "dataset": "airfoil",
+        "n": 150,
+        "pairs": 3,
+        "max_band": 1,
+        "kept_orig": 2,
+        "upper_nb": 2,
+        "kept_nb_exact": 2
+      },
+      {
+        "dataset": "airfoil",
+        "n": 300,
+        "pairs": 3,
+        "max_band": 1,
+        "kept_orig": 3,
+        "upper_nb": 3,
+        "kept_nb_exact": 3
+      },
+      {
+        "dataset": "airfoil",
+        "n": 600,
+        "pairs": 3,
+        "max_band": 1,
+        "kept_orig": 3,
+        "upper_nb": 3,
+        "kept_nb_exact": 3
+      },
+      {
+        "dataset": "concrete",
+        "n": 80,
+        "pairs": 3,
+        "max_band": 3,
+        "kept_orig": 2,
+        "upper_nb": 3,
+        "kept_nb_exact": 3
+      },
+      {
+        "dataset": "concrete",
+        "n": 150,
+        "pairs": 3,
+        "max_band": 3,
+        "kept_orig": 0,
+        "upper_nb": 0,
+        "kept_nb_exact": 0
+      },
+      {
+        "dataset": "concrete",
+        "n": 300,
+        "pairs": 3,
+        "max_band": 2,
+        "kept_orig": 3,
+        "upper_nb": 3,
+        "kept_nb_exact": 3
+      },
+      {
+        "dataset": "concrete",
+        "n": 600,
+        "pairs": 3,
+        "max_band": 2,
+        "kept_orig": 2,
+        "upper_nb": 2,
+        "kept_nb_exact": 2
+      },
+      {
+        "dataset": "diabetes",
+        "n": 80,
+        "pairs": 3,
+        "max_band": 7,
+        "kept_orig": 0,
+        "upper_nb": 0,
+        "kept_nb_exact": 0
+      },
+      {
+        "dataset": "diabetes",
+        "n": 150,
+        "pairs": 3,
+        "max_band": 5,
+        "kept_orig": 0,
+        "upper_nb": 0,
+        "kept_nb_exact": 0
+      },
+      {
+        "dataset": "diabetes",
+        "n": 300,
+        "pairs": 3,
+        "max_band": 3,
+        "kept_orig": 0,
+        "upper_nb": 0,
+        "kept_nb_exact": 0
+      }
+    ]
+  },
+  "slag": {
+    "control_0.917": {
+      "definition": "12 type-B pairs, full set (industrial counts withheld) vs 300/600/900/1500 subsamples, 3 sub-seeds; the printed 11/12 = 0.917",
+      "orig": {
+        "best": 1.0,
+        "band": 1.0,
+        "tau": 0.9166666666666666,
+        "all": 0.9166666666666666,
+        "n": 12,
+        "n_kept": 11
+      },
+      "nb": {
+        "best": 1.0,
+        "band": 1.0,
+        "tau": 0.9166666666666666,
+        "all": 0.9166666666666666,
+        "n": 12,
+        "n_kept": 11
+      },
+      "d_keep_all_pp": 0.0,
+      "d_keep_band_pp": 0.0,
+      "band_values_orig": [
+        1,
+        2
+      ],
+      "band_values_nb": [
+        1,
+        2
+      ],
+      "pairs_band_pass_to_fail": 0,
+      "pairs_band_fail_to_pass": 0,
+      "cell_band_changed": 0,
+      "max_abs_d_tau": 0.13333333333333341,
+      "printed_0.917_check": true,
+      "shipped_pair_table_check": {
+        "n_pairs_ship": 12,
+        "band_P_match": true,
+        "band_Q_match": true,
+        "d_tau_match": true,
+        "keep_all_match": true
+      },
+      "why_invariant": "no slag cell gains a candidate at 4.1647 either (the closest non-best model is far outside both thresholds on this smooth task), so band_NB == band_orig bit for bit and keep_band is untouched; the single failing pair fails on tau (0.133 > 0.10)"
+    },
+    "same_size_null_1.000": {
+      "definition": "12 type-A same-size re-run pairs across 4 cells",
+      "orig": {
+        "best": 1.0,
+        "band": 1.0,
+        "tau": 1.0,
+        "all": 1.0,
+        "n": 12,
+        "n_kept": 12
+      },
+      "nb": {
+        "best": 1.0,
+        "band": 1.0,
+        "tau": 1.0,
+        "all": 1.0,
+        "n": 12,
+        "n_kept": 12
+      },
+      "d_keep_all_pp": 0.0
+    },
+    "full_cell_orig": {
+      "best": "XGBoost",
+      "band": 1,
+      "delta_star": 0.014591811624417934,
+      "tau": 0.9777777777777779
+    },
+    "full_cell_nb": {
+      "best": "XGBoost",
+      "band": 1,
+      "delta_star": 0.021887717436626902,
+      "tau": 0.9777777777777779
+    }
+  },
+  "delta_star": {
+    "source": "Sec. 4 protocol tolerance Delta* = T_SUM*med_sd/sqrt(5)",
+    "med_sd": 0.0656,
+    "orig": 0.10905843544206066,
+    "nb": 0.16358765316309098,
+    "ratio": 1.5,
+    "printed_0.109_check": true,
+    "slag_full_cell_orig": 0.014591811624417934,
+    "slag_full_cell_nb": 0.021887717436626902,
+    "direction_note": "Delta* is a length in d units, so NB widens it by 1.5 (0.109 -> 0.1635); using 0.109 remains the stricter deployment allowance, as the manuscript says"
+  },
+  "judgement": {
+    "public_floor_orig": 0.45454545454545453,
+    "public_floor_nb_exact": 0.48484848484848486,
+    "public_floor_nb_exact_kept": 16,
+    "public_floor_nb_upper_bound": 0.5151515151515151,
+    "direction_of_band_correction": "wider (band_NB >= band_orig)",
+    "direction_of_floor_move": "up",
+    "slag_control_0.917_orig": 0.9166666666666666,
+    "slag_control_0.917_nb": 0.9166666666666666,
+    "slag_same_size_null_nb": 1.0,
+    "slag_direction": "flat",
+    "pooled_public_retention_0.303": 0.303,
+    "headline_pooled_below_floor_holds": true,
+    "gap_orig": 0.15154545454545454,
+    "gap_nb": 0.18184848484848487,
+    "slag_exceeds_public_floor": true,
+    "delta_star_orig": 0.10905843544206066,
+    "delta_star_nb": 0.16358765316309098,
+    "conclusion_changes": false,
+    "what_changes_in_the_manuscript": [
+      "the sentence 'a corrected band count cannot exceed the uncorrected one' is inverted: it can only be larger",
+      "the bracket [0.424, 0.515] is void; the exact corrected floor is 16/33 = 0.485 (cluster SE and Fisher recomputed)",
+      "the guarantee 'a pair whose two cells both have band <= 2 is unaffected' is void: with a wider band nothing is forced at pair level",
+      "the two slag controls and Delta* = 0.109 -> 0.164 are unaffected"
+    ]
+  },
+  "fisher_public_vs_slag": {
+    "orig_15_vs_12": {
+      "table": [
+        [
+          15,
+          18
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "odds_ratio": 0.0,
+      "p_two_sided": 0.0011690091995791014
+    },
+    "nb_exact_16_vs_12": {
+      "table": [
+        [
+          16,
+          17
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "odds_ratio": 0.0,
+      "p_two_sided": 0.0013256532049259757
+    },
+    "nb_upper_bound_17_vs_12": {
+      "table": [
+        [
+          17,
+          16
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "odds_ratio": 0.0,
+      "p_two_sided": 0.003375429819237781
+    }
+  }
+}

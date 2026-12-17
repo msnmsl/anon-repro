@@ -1,0 +1,819 @@
+{
+  "inputs": [
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/airfoil.csv",
+      "rows": 1503,
+      "cols": 6,
+      "sha256": "484560f12a520526e994a2f55c15e167eda38acbe5b0e12aa1aca3a823895957",
+      "provenance": "https://archive.ics.uci.edu/dataset/291/airfoil+self+noise"
+    },
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/concrete.csv",
+      "rows": 1030,
+      "cols": 9,
+      "sha256": "d2f93c0b535b950326d30195e7117c9d6d9f26697f54e0f24a3ca8351c5a5b42",
+      "provenance": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength"
+    },
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/diabetes.csv",
+      "rows": 442,
+      "cols": 11,
+      "sha256": "135d59d2ba53179fee4520a6e1e6d6b7b92c8b5beeede48bead69b4a74d61f77",
+      "provenance": "https://www.openml.org/d/267 (sklearn.datasets.load_diabetes)"
+    },
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/energy.csv",
+      "rows": 768,
+      "cols": 10,
+      "sha256": "cc8430f76d27e85558f687dc8d4bcc417dd3efbe470e9259f48737071c539cc5",
+      "provenance": "https://archive.ics.uci.edu/dataset/242/energy+efficiency"
+    },
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/realestate.csv",
+      "rows": 414,
+      "cols": 8,
+      "sha256": "676443cb1d9699b5dea95320d078669e463e08cbb7ea9190aaee822b287df3c4",
+      "provenance": "https://www.openml.org/d/41216 (real estate valuation)"
+    },
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/wine_red.csv",
+      "rows": 1599,
+      "cols": 12,
+      "sha256": "b296b75751d948667ba9dc0b7fd756eeda1fdaa8fb561465686bd870ca86a9ee",
+      "provenance": "https://archive.ics.uci.edu/dataset/186/wine+quality"
+    },
+    {
+      "file": "icml2027_supplement/code/nammd_exp/w3/data/yacht.csv",
+      "rows": 308,
+      "cols": 7,
+      "sha256": "262d5086d2eb3201b24ca5d8c0bd115180987e6b24026eaa6fd013051fd0ced4",
+      "provenance": "https://archive.ics.uci.edu/dataset/243/yacht+hydrodynamics"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/slag_percell.csv",
+      "rows": 3375,
+      "cols": 7,
+      "sha256": "dbaef73ad606057c2ec043c5bc0fd9f423ba0c1fa6d7dd8f876f7b1c30fbbb0e",
+      "provenance": "derived from the industrial partner data; the raw feature table is not redistributed, this per-cell table is"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/sweep_percell.csv",
+      "rows": 9450,
+      "cols": 7,
+      "sha256": "845db651864ab960c6fd3243e1e05c9418757fd96a45ca1c2fc7cfe15505fb6a",
+      "provenance": "public-sweep per-cell MAE table (14 cells, 9450 rows); regenerable from the seven public CSVs by code/repro_audit/end_to_end_public.py --stage sweep"
+    },
+    {
+      "file": "icml2027_supplement/results/e1_real.csv",
+      "rows": 9,
+      "cols": 10,
+      "sha256": "8a203d7c1c49f288d75932ec2e0680ee0e013e08d52618ef41df56f6396c03c1",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e1_size.csv",
+      "rows": 96,
+      "cols": 9,
+      "sha256": "9144ea7183eb794964ff6b43e992c2a1e27a1111868b55c32732edf068fd6aea",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e2_real.csv",
+      "rows": 36,
+      "cols": 9,
+      "sha256": "02e404cba5af5fb66ea68b36a1fa825c85c079fde2ac4716f14e6e9429c66549",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e2_transfer.csv",
+      "rows": 30,
+      "cols": 10,
+      "sha256": "9a6ca5d35e090bcbddd2b58bef1d806f5d20361b5d64bce21cc9cfa641171b40",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_anchor_only_baseline.csv",
+      "rows": 171,
+      "cols": 16,
+      "sha256": "a70b267d4a3dffddc70aea2a814d75070c05e927f5894df0f197bd94cb8bca1f",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_anchor_only_k19_supplementary.csv",
+      "rows": 36,
+      "cols": 16,
+      "sha256": "f82ce435402d2e795aaa8c8ef7ad85ec393edfc8c661cff8837d2d8ae80d2bef",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_anchor_only_paired.csv",
+      "rows": 57,
+      "cols": 22,
+      "sha256": "b5a7ae1c6c2c8c779d2a29d8fabd79049abd7e5cb9685d3559db537a0f8d16a2",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_anchor_only_paired_repeats.csv",
+      "rows": 17100,
+      "cols": 10,
+      "sha256": "83fe0e2b51a405566bd394671595c1b74a13c8fdeda02e36dab8f9710025442a",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_anchor_only_summary.csv",
+      "rows": 27,
+      "cols": 8,
+      "sha256": "afde1a2d0815c6e169e7f7006d80e9518a3bf925fbb1c3f883a6e3c46b34b41f",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_baselines.csv",
+      "rows": 165,
+      "cols": 8,
+      "sha256": "f18b0831981daccf0dcbfbdb098c9766fe1525f9d9235a24122eabc859c4e0e7",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_c2st_full.csv",
+      "rows": 35,
+      "cols": 6,
+      "sha256": "793bba2f4c2b4e75ff156dc34506fa6fceb79577627f0b4b46f820689be44e44",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_c2st_pilot.csv",
+      "rows": 4,
+      "cols": 3,
+      "sha256": "1fec70deb307dbd8b612ab801398233edbe6a59383f7c07a1249b7a87a5111f3",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_gate.csv",
+      "rows": 15,
+      "cols": 11,
+      "sha256": "94fa619b7731953becd2a669e9da2f97d65bca91ec831ac18e6c9df19a58a0c6",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_hhat_ablation.csv",
+      "rows": 150,
+      "cols": 14,
+      "sha256": "d0c828cfe957bdcf890c2bc5398a803b688c9712ca299aaa9fa44d9df64695a2",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_hhat_importance.csv",
+      "rows": 30,
+      "cols": 9,
+      "sha256": "3feb2c02d1f53052013b64a91cda3227b70a657f6726733a41ed4c52739326a6",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_matched_fr.csv",
+      "rows": 513,
+      "cols": 9,
+      "sha256": "8ce520121b0ea095e9ef4c70d6c3be434058d486f9ff0aafb32136742d33f515",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_matched_fr_summary.csv",
+      "rows": 81,
+      "cols": 7,
+      "sha256": "48f4bc3be92d28f66f90c38ad0627eb8a364a7620665b2aa6649cf83cefc9755",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_real.csv",
+      "rows": 33,
+      "cols": 13,
+      "sha256": "e2550d0e01ba945693fa3a42f1ea13adc4be5205ba91be012833a20e44ab29d5",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_real_table.csv",
+      "rows": 146,
+      "cols": 11,
+      "sha256": "fd6a1a5c9e5aa193d9b3021198f597ddb9da87ddd147e3d6cd358ca5e38895b7",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_recal.csv",
+      "rows": 141,
+      "cols": 13,
+      "sha256": "07a9a73a3ca01b8fb01ba05093962d199c49c10716903d9601f34aa1b44e95a7",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_recal_summary.csv",
+      "rows": 21,
+      "cols": 7,
+      "sha256": "d0bd38ae1b0eb8b515a75e06291eca1845dcbd2a4f87fc590de570fa5b459d53",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_weighted.csv",
+      "rows": 27,
+      "cols": 25,
+      "sha256": "1a0f7f2f8148bcaff12aeedf3efa620eec1aa58a439114ad26cd8a46ff92ce08",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e3_weighted_repeats.csv",
+      "rows": 2160,
+      "cols": 13,
+      "sha256": "97ff30e26072fe05084b631ae39585cabb493d390fd23f7e26617a571eab2f31",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e4_eps_holdout.csv",
+      "rows": 1,
+      "cols": 12,
+      "sha256": "6e1f016d0bbd28d9e813d70969f914ff69306ec885349f684cbd7c496a174a9e",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e5_labelfree.csv",
+      "rows": 36,
+      "cols": 25,
+      "sha256": "aec2997334069f918fdc208bc505ffec80a0cf54229dbaeed6e5b762ea2fcc3d",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e5_labelfree_summary.csv",
+      "rows": 8,
+      "cols": 14,
+      "sha256": "1dd8d847b56f51452e94b7ee143bddd7a3dabe5914935761930b8edf6c2267ed",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/e5_rho_perm.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "b6d83f801b6b5bb8a9969dd6e371b917d1e862706976fe4c0ea81d81682fd82c",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/e6_theory.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "9738970be0d9f0e5add4700788505a64e819ad1a15a28ea32d342983f08c1cdb",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/e7_mmd_size_ordering.csv",
+      "rows": 54,
+      "cols": 8,
+      "sha256": "f8c7853d7bd0865cb89cf048be2b96e629dad049bd670306706a1ec17604ce08",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/m5_minp_ablation.csv",
+      "rows": 3,
+      "cols": 9,
+      "sha256": "75cb74f68f1b81d03de032a404d7da9a7f8f75701bb5c9f34c0f3f31d1f93cec",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/m6_deff_unequal.csv",
+      "rows": 7,
+      "cols": 10,
+      "sha256": "6eac09017c6a70b555af9fdfbafa52f6b28f42a29d9d6dc5e381a0d17a8888eb",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/bands_paired.csv",
+      "rows": 9,
+      "cols": 7,
+      "sha256": "0bab22b074699b887ce83c11e18798486e2ac90720697a89313f4036ad4a9b2c",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w3_typei_perm_control.csv",
+      "rows": 9,
+      "cols": 10,
+      "sha256": "2275dd5840804fbfec6ce9a368ff57f22e4269ba30f6cee6a3d7476ae1878d6a",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/x1_effective_sample_size.csv",
+      "rows": 300,
+      "cols": 9,
+      "sha256": "bbe8a268e0198094dd53352d46357fc65eaa3adf3080bca5bcb9bcfafbe777fe",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/x2_design_effect.csv",
+      "rows": 20,
+      "cols": 12,
+      "sha256": "8eafee62c97d8abee56a6e3e04939934ee50124748bad888aef840d9edcf753d",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/x2_feature_icc_by_dim.csv",
+      "rows": 512,
+      "cols": 2,
+      "sha256": "beec5775c11f208bb2e7fcea63db8136b6d1ca047b06779e0d6e91485a552ef3",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/x4_domain_error.csv",
+      "rows": 36,
+      "cols": 15,
+      "sha256": "e21d99a27c0dc4f145283f432f60e29079aafa0f85f064132a6d7aaac233dadc",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/irontemp_domain_20261030/e5_irontemp_pairs.csv",
+      "rows": 21,
+      "cols": 19,
+      "sha256": "a95e3c6f15da809c716a396a5d7e70337decf9344b8a2bd9173914ba1e28114c",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/irontemp_domain_20261030/e6_irontemp_perturb.csv",
+      "rows": 24,
+      "cols": 8,
+      "sha256": "d795f0163f29d2ed68fc4005584bfd8616bfaa58f0b9ac5989590a06869a1577",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/irontemp_domain_20261030/m4_remit_irontemp.csv",
+      "rows": 16,
+      "cols": 10,
+      "sha256": "721b5e317ed2d63c50d44ef7b5b9567eda88e7ca3de3c7270862780f081e3ffc",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/e12_slag_pairs.csv",
+      "rows": 72,
+      "cols": 18,
+      "sha256": "fe698d730eaad243a9a509abea035a3d90f6ffba40f4da5ff99b8fd419a8392d",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/e12_slag_pairs_summary.csv",
+      "rows": 24,
+      "cols": 13,
+      "sha256": "0bb3ae00a391bfb83073001873bf727f9883fc7ec6b0c6596a1f4e8debbd6d25",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/e3_slag_sweep_pairs.csv",
+      "rows": 12,
+      "cols": 17,
+      "sha256": "cee8f397ad06428df2fc6234808b0fb56203dab0ed88a3fa6b06ee6559016a0a",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/e4_baselines_slag.csv",
+      "rows": 24,
+      "cols": 12,
+      "sha256": "3f6534ecb3293ae78eca0e19542494a26225936e47f02d5372970a17c390b3db",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/e4_baselines_sweep.csv",
+      "rows": 33,
+      "cols": 13,
+      "sha256": "5372139b827947ddb38b06fe3c5298bc6f86666a638c780f990adbe14e71d074",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/m3_remit_slag.csv",
+      "rows": 10,
+      "cols": 9,
+      "sha256": "50a32b009b016341fc046ef9d52f87504484dc7a58ddcf97f459e86b62f63d11",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1234_pilot_20261029/w2_screen_detail.csv",
+      "rows": 44,
+      "cols": 17,
+      "sha256": "ad8bc923dbe9cdf8aa97f0e51b896b209e19c5c942e6747621bc8cc63d69a4a4",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1234_pilot_20261029/w3_typeI_9datasets.csv",
+      "rows": 9,
+      "cols": 7,
+      "sha256": "dc3613e831afced791e4f322767c3292c8df70c14304a5c50dbccded400b62cd",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1234_pilot_20261029/w3_typei.csv",
+      "rows": 7,
+      "cols": 11,
+      "sha256": "56045de7f0c8559d47ef7b0a0490d717c86fd0c3b4c531e029df034ae3f9ce6a",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1234_pilot_20261029/w4_anchor.csv",
+      "rows": 108,
+      "cols": 9,
+      "sha256": "1bdfe9e958b0a70a7ea5396fd2d90d853be9cf9a00fd7a29cfe1b0d1223af8c0",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/m1_noise_floor_cells.csv",
+      "rows": 11,
+      "cols": 9,
+      "sha256": "a1afebb47fa915769536c5c8f49619927ab2ca78fafcd8dd3d78c5ec0ed11fd8",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/m1_noise_floor_pairs.csv",
+      "rows": 33,
+      "cols": 7,
+      "sha256": "cfd87bcadd429ac9910400395d02468b2a8a6856608c76c6c01e3cfb160e9714",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/m2_minp_floor_pairs.csv",
+      "rows": 135,
+      "cols": 5,
+      "sha256": "9e5289c7d5112aa6c825bbe755dc5395f72c28d1ea65a1fd9eaaaaa66ccd3e6e",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/m2_minp_floor_sweep.csv",
+      "rows": 8,
+      "cols": 7,
+      "sha256": "e94d400a066cd39a11eaf7bf7d54dd46b2b3e11121d40d197ada780553bd2921",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/sweep_paired.csv",
+      "rows": 14,
+      "cols": 6,
+      "sha256": "e1e0afc95f71478944eaa9cb3bfba47a84b4b9b636140d726e84a366c6a91ffd",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_iron.csv",
+      "rows": 36,
+      "cols": 7,
+      "sha256": "475e416182bd793452c21f30374498310e6986689425a94ac4f81a7a63774630",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+      "rows": 66,
+      "cols": 20,
+      "sha256": "a1cfc8fd8d4521e4a1a4cb924216bf8bd50b05df739b8736a3d0d73c65d0f6e5",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_equal_size_control/auc_results.csv",
+      "rows": 47,
+      "cols": 14,
+      "sha256": "a9f926427e8b1fb94a86511052bd5cc05a8cd0d814f9500d83ad5e1fad536a21",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w1_equal_size_control/typeA_pairs_metrics.csv",
+      "rows": 12,
+      "cols": 16,
+      "sha256": "55c3f8b3d282c1805afecba36c5e128656747216301991410c326561ecad7bf2",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w2_mmdagg_20261030/w2_mmdagg_detail.csv",
+      "rows": 44,
+      "cols": 36,
+      "sha256": "1f4e81ed9dc2884ceed2f527bf85bc41d65d36b53a5b224483701f27df653b18",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w3_formal_20261030/w3_typeI_9datasets_R200_mmdagg.csv",
+      "rows": 9,
+      "cols": 34,
+      "sha256": "7fcfde78bacd268c9736227fa7977f4c1dc2b3bc990429ce07e6c4331cffdc28",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/nammd_exp/w3_formal_20261030/w3_typeI_9datasets_quick_mmdagg.csv",
+      "rows": 2,
+      "cols": 34,
+      "sha256": "beec98093206c32a5a8a30f4080a5c403124ff853f3082df87f8e79d431d7bad",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/data_fingerprints.csv",
+      "rows": 114,
+      "cols": 5,
+      "sha256": "28c9cf3fb35d92267dd88cb27958c3cf55de9a10de7a33c993db37de0047df59",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/data_fingerprints.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "self-referential: hash omitted (file cannot hash itself)",
+      "provenance": "self-referential entry; excluded from hash validation"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/delta_sens.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "dca360eeed225be7a0ea52bea60d8b1e4410706e6cc38d44b3a15f7b5419482b",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/e1_real_recomputed.csv",
+      "rows": 8,
+      "cols": 12,
+      "sha256": "2a35cc575ec3e25aa56f437e91e038ffb348a9873a2441a9f0c44f51214c1cda",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/e1_real_recomputed.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "b2e36bd0a6cd7a9cdc0a90156d77b886274a651aac5d62002d85f83a386179dc",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/end_to_end_public.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "faa65236dd4042eadffb1aca4a8d35c42a3fdcae55f8fa8ed6f8294695fbd44a",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/floor_decomposition.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "3bbf4b0774821b1b9ac29a011fc8adad7bf2e2d085a0c4329933a943a3fe40aa",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/head_verdict_e5_pairs.csv",
+      "rows": 21,
+      "cols": 30,
+      "sha256": "ee47ee649d6a7af1a2c1975e9d1579dcc6ceece863b90b5794cb8553c323d12e",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/head_verdict_e6_sensitivity.csv",
+      "rows": 24,
+      "cols": 15,
+      "sha256": "75b4e82e6d22acb795dbb5902910088e855aa6bcbe43b2f2c72a7a397d3cd5bc",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/head_verdict_sanity.csv",
+      "rows": 2,
+      "cols": 11,
+      "sha256": "727c5c4631ac82bda001e18fd972ac2057fb45c087c02b9052f836895e021180",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/head_verdict_summary.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "bd1169b91629e7f2d4ac6ea44693376bd09cec256fb5db23ac645f3a80c80fed",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/hhat_ablation_sourcelevel.csv",
+      "rows": 8547,
+      "cols": 18,
+      "sha256": "65d18f7f27685eb078f50b577c7abe3588f0e54a75ea1cfdf878180843c8ed65",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/hhat_ablation_sourcelevel.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "8ead790d300dd042ee7ea8e5e4c2acb0e53af4e82eb97362beb4d1f15524a663",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/hhat_ablation_sourcelevel_summary.csv",
+      "rows": 363,
+      "cols": 19,
+      "sha256": "ebff4e374f3eebbe97c58535a1b24172ddbafb1b080b4a53a0fb5c44c69f51b0",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/icc8_robustness_row.csv",
+      "rows": 4,
+      "cols": 12,
+      "sha256": "73f37644910d6f88cd6f838821baa6c7ae13e271d7c8b640189c9e8aefe02c78",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/icc8_robustness_row.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "50841d3cccf4ff83fbcb4aee35e0d20705a49dba1bd077bf7e40178ef5bffa71",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/iron_feature_colstats.csv",
+      "rows": 512,
+      "cols": 5,
+      "sha256": "7c5ad891d1b24edb9ab5c314135fcfc5aee6bdf1b5946e5787b306e1f6dd751f",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/m7_hierarchical_boot.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "c3902dbb657d74133861ee51f5e711c7bb958eaf2a4c1df92862a85835b8a6db",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/m7_hierarchical_boot_conditions.csv",
+      "rows": 35,
+      "cols": 8,
+      "sha256": "f6ba3aa9020121c4255bfa807ae76eb8980bd9072ccad97348e899302307de70",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/m7_hierarchical_boot_rho_draws.csv",
+      "rows": 2000,
+      "cols": 3,
+      "sha256": "32faf34cf96d7bf73573cd08778e7126629e96b64c338c815ab3b8fa6aea5647",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/nb_correction_sensitivity.csv",
+      "rows": 33,
+      "cols": 29,
+      "sha256": "59c239496ef3a62b6fd82398cfec63175884b5db8f7d8451088e71dad9611ff9",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/nb_correction_sensitivity.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "a1674a03b0dc2b5ba9949775b7675e80a6261b15a96d0bb1b635bd34c815337b",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/nb_correction_sensitivity_slag.csv",
+      "rows": 12,
+      "cols": 24,
+      "sha256": "fddf718f9a80daed962403f043d2a0302f64746144c1aaff82f0949e837b18db",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/nb_public_cell_tstats.csv",
+      "rows": 336,
+      "cols": 10,
+      "sha256": "534ca81e60e0756085ab3fbc58d490476ae737dd01c68c5a232edbcc3910d897",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/number_ledger.csv",
+      "rows": 28,
+      "cols": 8,
+      "sha256": "cfa6bb046c239e9aca3cdc7d3cc6ee3b65bc014729902789430f4c396309b92a",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/number_ledger.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "01df119d278e85dca8997199417f9e33cee4d285cd3150729e7e6ad341776d40",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/review4_p2_icc_full.csv",
+      "rows": 9,
+      "cols": 25,
+      "sha256": "9f064d6bf9a0ea110831439d66018c503704689c2d5ac25f44bef0be9d463704",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control.csv",
+      "rows": 27,
+      "cols": 17,
+      "sha256": "1363969d1f417607771a2a5e32ba3ec3321d7e60b80ec1a11ff5b6413d51a0e3",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "bcb168256aef66f5b863322cc91fd5e9a8d075c1cb912d4ca07eb93c97fd06be",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control_all9.csv",
+      "rows": 27,
+      "cols": 17,
+      "sha256": "1363969d1f417607771a2a5e32ba3ec3321d7e60b80ec1a11ff5b6413d51a0e3",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control_all9.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "bcb168256aef66f5b863322cc91fd5e9a8d075c1cb912d4ca07eb93c97fd06be",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control_replicates.csv",
+      "rows": 2700,
+      "cols": 13,
+      "sha256": "db053d675e9f73b869093205a1b46dc7385ffedf993edbe9178e114b43ef6f56",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control_replicates_all9.csv",
+      "rows": 2700,
+      "cols": 13,
+      "sha256": "db053d675e9f73b869093205a1b46dc7385ffedf993edbe9178e114b43ef6f56",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/single_bandwidth_control_replicates_smoke.csv",
+      "rows": 30,
+      "cols": 13,
+      "sha256": "21870221a67be1dbcba0e837143323bd08bbcb14cc216bbae3b4fc4953a9d34f",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/slag_null.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "9a12462b5eef9fdadf6cb6ea26e79d1e48708b60f4800115267f26afe4b7d8bb",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/sweep_percell_regen.csv",
+      "rows": 9450,
+      "cols": 7,
+      "sha256": "47aeb28d1dd4bb081ebc7562d18b1d79d5115b9e35e4569318a0e76668acf9de",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/sweep_regen_meta.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "9e2c740ce156ef89e6cb245e28d5d9076aeee57b1b6c594c255c8f425c88379f",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/tau_band_tolerance_sensitivity.csv",
+      "rows": 27,
+      "cols": 10,
+      "sha256": "9ab885edd22902c247b1bf2c3a6244cef33c8c4916030e118742671d1e61f5e6",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/tau_band_tolerance_sensitivity.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "488a5a79e89213bf707833bbd52e7d499574f058bf84245562e70151815d930d",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/unified_verdict_check.json",
+      "rows": null,
+      "cols": null,
+      "sha256": "ef269c98d51795e2c8909c1c08e08e6948f9d89ae089cee1780a8f9c43515849",
+      "provenance": "result json"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/unified_verdict_pairs.csv",
+      "rows": 45,
+      "cols": 9,
+      "sha256": "22e4a7a40e3807251ea6e836f348490162d136afff46908ea2a12e38d98bfb93",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/verdict_condition_map.csv",
+      "rows": 4,
+      "cols": 6,
+      "sha256": "936164c2b3231798827b53dd2338019182ac54de179568cdd6ab17b387a828b3",
+      "provenance": "result table"
+    },
+    {
+      "file": "icml2027_supplement/results/repro_audit/w1_pairs_regen.csv",
+      "rows": 66,
+      "cols": 20,
+      "sha256": "1a979779d664d9c509e19cd0a31a8b9d5255c5f243a857c4cdf46dd264e5e168",
+      "provenance": "result table"
+    }
+  ],
+  "feature_matrices": [
+    {
+      "file": "icml2027_supplement/features/mmd_var_ratio_probe.npy",
+      "sha256": "750204debca902e61a6645d486ca538ae2f48bc17583f9d19359e0efba094300",
+      "provenance": "synthetic array; regenerable from code/theory_p1p3/_probe_mmd_var_ratio.py with RandomState(20261120)",
+      "arrays": {
+        "probe": {
+          "shape": [
+            30,
+            5
+          ],
+          "dtype": "float64"
+        }
+      },
+      "note": "synthetic, no industrial data; retained in public release"
+    }
+  ]
+}

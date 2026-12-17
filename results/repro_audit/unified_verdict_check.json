@@ -1,0 +1,92 @@
+{
+  "verdict_source_sha256": {
+    "m1_public": "9d97e3ae774abfc28167effb8a55a63bfc938f68d5fd6bd499079703fb81b920",
+    "m1_copy_in_audit": "9d97e3ae774abfc28167effb8a55a63bfc938f68d5fd6bd499079703fb81b920",
+    "slag_audit": "9d97e3ae774abfc28167effb8a55a63bfc938f68d5fd6bd499079703fb81b920",
+    "slag_pkg": "9d97e3ae774abfc28167effb8a55a63bfc938f68d5fd6bd499079703fb81b920"
+  },
+  "verdict_byte_identical_across_all_four_copies": true,
+  "constants_extracted": {
+    "m1_public": {
+      "H_TAU": "0.10",
+      "T_SUM": "stats.t.ppf(0.975, 4) + stats.t.ppf(0.80, 4)",
+      "C4_3": "0.8862          # E[s]/sigma for a 3-sample SD"
+    },
+    "m1_copy_in_audit": {
+      "H_TAU": "0.10",
+      "T_SUM": "stats.t.ppf(0.975, 4) + stats.t.ppf(0.80, 4)",
+      "C4_3": "0.8862          # E[s]/sigma for a 3-sample SD"
+    },
+    "slag_audit": {
+      "H_TAU": "0.10",
+      "T_SUM": "stats.t.ppf(0.975, 4) + stats.t.ppf(0.80, 4)",
+      "C4_3": "0.8862"
+    },
+    "slag_pkg": {
+      "H_TAU": "0.10",
+      "T_SUM": "stats.t.ppf(0.975, 4) + stats.t.ppf(0.80, 4)",
+      "C4_3": "0.8862"
+    }
+  },
+  "pair_rule_expressions": {
+    "m1_public": [
+      "v1[\"best\"] == v2[\"best\"]",
+      "abs(v1[\"band\"] - v2[\"band\"]) <= 1",
+      "abs(v1[\"tau\"] - v2[\"tau\"]) <= H_TAU"
+    ],
+    "m1_copy_in_audit": [
+      "v1[\"best\"] == v2[\"best\"]",
+      "abs(v1[\"band\"] - v2[\"band\"]) <= 1",
+      "abs(v1[\"tau\"] - v2[\"tau\"]) <= H_TAU"
+    ],
+    "slag_audit": [
+      "v1[\"best\"] == v2[\"best\"]",
+      "abs(v1[\"band\"] - v2[\"band\"]) <= 1",
+      "abs(v1[\"tau\"] - v2[\"tau\"]) <= H_TAU"
+    ],
+    "slag_pkg": [
+      "v1[\"best\"] == v2[\"best\"]",
+      "abs(v1[\"band\"] - v2[\"band\"]) <= 1",
+      "abs(v1[\"tau\"] - v2[\"tau\"]) <= H_TAU"
+    ]
+  },
+  "constants_used_here": {
+    "H_TAU": 0.1,
+    "T_SUM": 3.7174096824423772,
+    "C4_3": 0.8862
+  },
+  "public": {
+    "raw_percell_available_in_workspace": false,
+    "raw_path_in_m1_script": "external/slag_manuscript/_data/crossdomain_out/sweep_percell.csv",
+    "confirmation_level": "archived verdict components recombined with the shared pair rule",
+    "n_pairs": 33,
+    "kept": 15,
+    "joint": 0.45454545454545453,
+    "component_recombination_match": true,
+    "component_rates": {
+      "keep_best": 0.6666666666666666,
+      "keep_band": 0.8484848484848485,
+      "keep_tau": 0.7575757575757576
+    }
+  },
+  "slag": {
+    "raw_percell_available_in_workspace": true,
+    "confirmation_level": "end-to-end recompute from raw per-cell rows",
+    "n_cells": 4,
+    "n_pairs": 12,
+    "kept": 12,
+    "joint": 1.0,
+    "archived_row_match": {
+      "keep_best": true,
+      "keep_band": true,
+      "keep_tau": true,
+      "keep_all": true
+    },
+    "component_rates": {
+      "keep_best": 1.0,
+      "keep_band": 1.0,
+      "keep_tau": 1.0
+    }
+  },
+  "difference_slag_minus_public": 0.5454545454545454
+}

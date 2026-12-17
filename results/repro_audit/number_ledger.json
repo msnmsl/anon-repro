@@ -1,0 +1,258 @@
+[
+  {
+    "claim": "public floor, composite keep",
+    "paper": 0.455,
+    "computed": 0.454545,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "pair_type=='A' . keep_all (mean)",
+    "formula": "15/33"
+  },
+  {
+    "claim": "  A pair count",
+    "paper": 33.0,
+    "computed": 33.0,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "rows",
+    "formula": "n"
+  },
+  {
+    "claim": "  A best component",
+    "paper": 0.667,
+    "computed": 0.666667,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "keep_best",
+    "formula": "22/33"
+  },
+  {
+    "claim": "  A band component",
+    "paper": 0.848,
+    "computed": 0.848485,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "keep_band",
+    "formula": "28/33"
+  },
+  {
+    "claim": "  A tau component",
+    "paper": 0.758,
+    "computed": 0.757576,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "keep_tau",
+    "formula": "25/33"
+  },
+  {
+    "claim": "  A cluster-bootstrap SE",
+    "paper": 0.131,
+    "computed": 0.13201,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "cells = dataset x size",
+    "formula": "sd of cluster-resampled mean",
+    "note": "95% CI [0.212, 0.727] (paper [0.21, 0.70])"
+  },
+  {
+    "claim": "pooled subsample retention (type B)",
+    "paper": 0.303,
+    "computed": 0.30303,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/w1_pairs.csv",
+    "field": "pair_type=='B' . keep_all (mean)",
+    "formula": "10/33"
+  },
+  {
+    "claim": "slag full-vs-subsample keep_all",
+    "paper": 0.917,
+    "computed": 0.916667,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/slag_domain_20261030/e3_slag_sweep_pairs.csv",
+    "field": "keep_all (mean)",
+    "formula": "11/12"
+  },
+  {
+    "claim": "slag same-size null keep_all",
+    "paper": 1.0,
+    "computed": 1.0,
+    "ok": true,
+    "source": "icml2027_supplement/results/repro_audit/slag_null.json",
+    "field": "empirical.joint",
+    "formula": "12/12"
+  },
+  {
+    "claim": "Spearman DEFF vs observed size, 9 pts",
+    "paper": 0.899,
+    "computed": 0.89916,
+    "ok": true,
+    "source": "icml2027_supplement/results/e1_real.csv",
+    "field": "DEFF, observed_size",
+    "formula": "spearmanr"
+  },
+  {
+    "claim": "  without the two zero-controls, 7 pts",
+    "paper": 0.847,
+    "computed": 0.846881,
+    "ok": true,
+    "source": "icml2027_supplement/results/e1_real.csv",
+    "field": "drop wine_red, diabetes",
+    "formula": "spearmanr"
+  },
+  {
+    "claim": "  without wine_red, 8 pts",
+    "paper": 0.892,
+    "computed": 0.891566,
+    "ok": true,
+    "source": "icml2027_supplement/results/e1_real.csv",
+    "field": "drop wine_red",
+    "formula": "spearmanr"
+  },
+  {
+    "claim": "  without wine_red and both controls, 6 pts",
+    "paper": 0.754,
+    "computed": 0.753702,
+    "ok": true,
+    "source": "icml2027_supplement/results/e1_real.csv",
+    "field": "drop wine_red, diabetes, yacht",
+    "formula": "spearmanr"
+  },
+  {
+    "claim": "retention at alpha=0.05",
+    "paper": 0.012,
+    "computed": 0.012209,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "setting=='random_grouped' & alpha==0.05 . retention_mean",
+    "formula": ""
+  },
+  {
+    "claim": "retention at alpha=0.1",
+    "paper": 0.053,
+    "computed": 0.052929,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "setting=='random_grouped' & alpha==0.1 . retention_mean",
+    "formula": ""
+  },
+  {
+    "claim": "retention at alpha=0.2",
+    "paper": 0.153,
+    "computed": 0.153165,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "setting=='random_grouped' & alpha==0.2 . retention_mean",
+    "formula": ""
+  },
+  {
+    "claim": "source-level coverage at alpha=0.05",
+    "paper": 0.955,
+    "computed": 0.95454,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "setting=='random_grouped' & alpha==0.05 . coverage_mean",
+    "formula": ""
+  },
+  {
+    "claim": "source-level coverage at alpha=0.1",
+    "paper": 0.874,
+    "computed": 0.874202,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "setting=='random_grouped' & alpha==0.1 . coverage_mean",
+    "formula": ""
+  },
+  {
+    "claim": "source-level coverage at alpha=0.2",
+    "paper": 0.783,
+    "computed": 0.782967,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "setting=='random_grouped' & alpha==0.2 . coverage_mean",
+    "formula": ""
+  },
+  {
+    "claim": "CUF = Pr(unsafe|pass) at alpha=0.10",
+    "paper": 0.289,
+    "computed": 0.289127,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "false_reuse_mean / retention_mean @ alpha=0.10",
+    "formula": "0.0153 / 0.0529 = 0.289"
+  },
+  {
+    "claim": "LOSO n_test-weighted mean coverage, alpha=0.10",
+    "paper": 0.927,
+    "computed": 0.927049,
+    "ok": true,
+    "source": "icml2027_supplement/results/e3_real.csv",
+    "field": "alpha==0.10 & setting=='leave_one_source_out' & safe_frac_mean>0 . coverage_mean",
+    "formula": "sum(n*coverage)/sum(n) over the five eligible sources",
+    "note": "5 eligible sources, n_test=[21, 35, 24, 24, 18] (W=122), coverage=[1.0, 0.94143, 0.89375, 0.9125, 0.87778]"
+  },
+  {
+    "claim": "NB-corrected public floor",
+    "paper": 0.485,
+    "computed": 0.484848,
+    "ok": true,
+    "source": "icml2027_supplement/results/repro_audit/nb_correction_sensitivity.json",
+    "field": "public_floor.nb_exact.point",
+    "formula": "16/33"
+  },
+  {
+    "claim": "  NB corrected kept count",
+    "paper": 16.0,
+    "computed": 16.0,
+    "ok": true,
+    "source": "icml2027_supplement/results/repro_audit/nb_correction_sensitivity.json",
+    "field": "public_floor.nb_exact.n_kept",
+    "formula": ""
+  },
+  {
+    "claim": "deployment tolerance Delta* (log units)",
+    "paper": 0.109,
+    "computed": 0.109139,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/bands_paired.csv",
+    "field": "dataset=='viscosity' . delta_ln",
+    "formula": "T*0.0656/sqrt(5)"
+  },
+  {
+    "claim": "Delta* in Delta-MAE units",
+    "paper": 0.164,
+    "computed": 0.164365,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/bands_paired.csv",
+    "field": "dataset=='viscosity' . delta",
+    "formula": "T*0.09886/sqrt(5)"
+  },
+  {
+    "claim": "NB-corrected Delta*",
+    "paper": 0.164,
+    "computed": 0.163708,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/bands_paired.csv",
+    "field": "1.5 * delta_ln",
+    "formula": "nb_se_factor = 1.5"
+  },
+  {
+    "claim": "  per-cell Delta* recomputation (14 cells)",
+    "paper": null,
+    "computed": 0.0,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/w1_20261030/sweep_paired.csv",
+    "field": "delta vs T*med_sd_d/sqrt(5)",
+    "formula": "max abs difference",
+    "note": null
+  },
+  {
+    "claim": "  bands_paired.csv Delta* rescaling (8 k=5 rows)",
+    "paper": null,
+    "computed": 0.0,
+    "ok": true,
+    "source": "icml2027_supplement/results/nammd_exp/bands_paired.csv",
+    "field": "delta vs T*med_sd_d/sqrt(5)",
+    "formula": "max abs difference",
+    "note": null
+  }
+]

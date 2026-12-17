@@ -1,0 +1,137 @@
+{
+  "generated_by": "code/repro_audit/end_to_end_public.py",
+  "python": "3.10.8",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "sklearn": "1.7.2",
+  "xgboost": "3.2.0",
+  "sweep_regen_rows": 9450,
+  "public_csv": {
+    "concrete": {
+      "n_full": 1030,
+      "sha256": "d2f93c0b535b950326d30195e7117c9d6d9f26697f54e0f24a3ca8351c5a5b42",
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1030
+      ]
+    },
+    "airfoil": {
+      "n_full": 1503,
+      "sha256": "484560f12a520526e994a2f55c15e167eda38acbe5b0e12aa1aca3a823895957",
+      "sizes": [
+        80,
+        150,
+        300,
+        600,
+        1503
+      ]
+    },
+    "diabetes": {
+      "n_full": 442,
+      "sha256": "135d59d2ba53179fee4520a6e1e6d6b7b92c8b5beeede48bead69b4a74d61f77",
+      "sizes": [
+        80,
+        150,
+        300,
+        442
+      ]
+    }
+  },
+  "sweep_match": {
+    "ref": "sweep_percell.csv",
+    "n_ref": 9450,
+    "n_ref_covered": 9450,
+    "n_regen": 9450,
+    "n_matched": 9450,
+    "keys": [
+      "dataset",
+      "n",
+      "sub_seed",
+      "model",
+      "split",
+      "fold"
+    ],
+    "max_abs_diff": 1.609823385706477e-15,
+    "max_rel_diff": 4.4030014404063475e-15,
+    "n_exact": 9450,
+    "n_gt_1e9": 0,
+    "identical": true
+  },
+  "percell_source": "sweep_percell_regen.csv",
+  "percell_sha256": "47aeb28d1dd4bb081ebc7562d18b1d79d5115b9e35e4569318a0e76668acf9de",
+  "pairs_rows": 66,
+  "pairs_match": {
+    "ref": "w1_pairs.csv",
+    "n_ref": 66,
+    "n_regen": 66,
+    "n_matched": 66,
+    "max_abs_diff_nammd_agg": 9.952975943416931e-17,
+    "max_abs_diff_exc_max": 4.459654867616791e-12,
+    "max_abs_diff_min_p": 1.1102230246251565e-16,
+    "n_disagree_keep_best": 0,
+    "n_disagree_keep_band": 0,
+    "n_disagree_keep_tau": 0,
+    "n_disagree_keep_all": 0,
+    "identical": true
+  },
+  "assertions": {
+    "typeA_n_pairs": {
+      "computed": 33,
+      "paper": 33,
+      "ok": true
+    },
+    "typeB_n_pairs": {
+      "computed": 33,
+      "paper": 33,
+      "ok": true
+    },
+    "typeA_keep_all_rate": {
+      "computed": 0.454545,
+      "paper": 0.455,
+      "ok": true
+    },
+    "typeB_keep_all_rate": {
+      "computed": 0.30303,
+      "paper": 0.303,
+      "ok": true
+    },
+    "typeA_best_component": {
+      "computed": 0.666667,
+      "paper": 0.667,
+      "ok": true
+    },
+    "typeA_band_component": {
+      "computed": 0.848485,
+      "paper": 0.848,
+      "ok": true
+    },
+    "typeA_tau_component": {
+      "computed": 0.757576,
+      "paper": 0.758,
+      "ok": true
+    },
+    "typeA_cluster_se": {
+      "computed": 0.1297,
+      "paper": 0.131,
+      "ok": true,
+      "note": "bootstrap seed not archived; range 0.1256-0.1345 over 20 seeds"
+    },
+    "typeA_cluster_ci": {
+      "computed": [
+        0.212,
+        0.727
+      ],
+      "paper": [
+        0.21,
+        0.7
+      ],
+      "ok": true,
+      "note": "same bootstrap-seed caveat"
+    }
+  },
+  "all_ok": true,
+  "elapsed_s": 878.7
+}

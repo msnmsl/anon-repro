@@ -1,0 +1,95 @@
+{
+  "data": "results/repro_audit/review4_p2_icc_full.csv",
+  "n_rows": {
+    "nine": 9,
+    "seven_no_zero_controls": 7,
+    "eight_no_wine_red": 8
+  },
+  "dropped_for_eight": [
+    "wine_red"
+  ],
+  "table": [
+    {
+      "estimator": "mean, trunc (baseline)",
+      "key": "mean_trunc",
+      "rho9": 0.8991596638655464,
+      "p9_asym": 0.0009702694880889046,
+      "p9_exact": 0.0020006613756613756,
+      "rho7": 0.8468812149338255,
+      "p7_asym": 0.016197127467871632,
+      "rho8": 0.8915662650602408,
+      "p8_asym": 0.0029337829429448817,
+      "p8_exact": 0.005505952380952381,
+      "n_perm8": 40320,
+      "rho8_check": 0.8916
+    },
+    {
+      "estimator": "median, trunc",
+      "key": "median_trunc",
+      "rho9": 0.9159663865546219,
+      "p9_asym": 0.000521310809224081,
+      "p9_exact": 0.0012896825396825397,
+      "rho7": 0.8829187134416479,
+      "p7_asym": 0.008450342381896611,
+      "rho8": 0.9156626506024095,
+      "p8_asym": 0.001406424813068381,
+      "p8_exact": 0.0033234126984126983,
+      "n_perm8": 40320,
+      "rho8_check": 0.9157
+    },
+    {
+      "estimator": "mean, no trunc",
+      "key": "mean_raw",
+      "rho9": 0.8991596638655464,
+      "p9_asym": 0.0009702694880889046,
+      "p9_exact": 0.0020006613756613756,
+      "rho7": 0.8468812149338255,
+      "p7_asym": 0.016197127467871632,
+      "rho8": 0.8915662650602408,
+      "p8_asym": 0.0029337829429448817,
+      "p8_exact": 0.005505952380952381,
+      "n_perm8": 40320,
+      "rho8_check": 0.8916
+    },
+    {
+      "estimator": "median, no trunc",
+      "key": "median_raw",
+      "rho9": 0.9159663865546219,
+      "p9_asym": 0.000521310809224081,
+      "p9_exact": 0.0012896825396825397,
+      "rho7": 0.8829187134416479,
+      "p7_asym": 0.008450342381896611,
+      "rho8": 0.9156626506024095,
+      "p8_asym": 0.001406424813068381,
+      "p8_exact": 0.0033234126984126983,
+      "n_perm8": 40320,
+      "rho8_check": 0.9157
+    }
+  ],
+  "deff_ordering_vs_baseline": {
+    "mean_trunc_9": 1.0,
+    "mean_trunc_8": 0.9999999999999998,
+    "mean_trunc_7": 1.0,
+    "median_trunc_9": 0.9831932773109244,
+    "median_trunc_8": 0.9759036144578312,
+    "median_trunc_7": 0.9642857142857145,
+    "mean_raw_9": 1.0,
+    "mean_raw_8": 0.9999999999999998,
+    "mean_raw_7": 1.0,
+    "median_raw_9": 0.9831932773109244,
+    "median_raw_8": 0.9759036144578312,
+    "median_raw_7": 0.9642857142857145
+  },
+  "headline": {
+    "rho8_baseline": 0.8915662650602408,
+    "p8_exact_baseline": 0.005505952380952381,
+    "p8_asym_baseline": 0.0029337829429448817,
+    "printed_text_check_0.892": true,
+    "printed_text_check_p0.0055": true,
+    "range_rho8_across_estimators": [
+      0.8915662650602408,
+      0.9156626506024095
+    ]
+  },
+  "note": "8! = 40320 orderings enumerated, so the p-value is exact, not the asymptotic t approximation used for the 9-row column"
+}

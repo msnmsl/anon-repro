@@ -1,0 +1,18 @@
+== hot-metal head 对照（ridge vs released point predictions） ==
+E5 21 对中官方 Q 覆盖: 4 对
+E5 ridge keep 基线: {'keep3': 8, 'keep5': 15, 'keep8': 21}
+E5 可比对的 Q 锚点子集:
+ pair_id     family  nQ  nQ_official  dMAE_ridge_full  dMAE_ridge_sub  dMAE_official_sub  flip3  flip5  flip8
+       5   time_adj  22           11           2.2747          1.9060            -0.8506    0.0    0.0    0.0
+       9   time_gap  13           13           6.4314          6.4314            -7.5009    1.0    1.0    0.0
+      10   time_gap  13           13           0.5798          0.5798            -2.1109    0.0    0.0    0.0
+      22 cross_port 249           10           3.2322         11.7889             7.3065    0.0    0.0    1.0
+E5 子集 keep: {'ridge_sub': {'keep3': 2, 'keep5': 2, 'keep8': 3}, 'official': {'keep3': 3, 'keep5': 3, 'keep8': 4}, 'flips': {'flip3': 1, 'flip5': 1, 'flip8': 1}}
+E6 ridge CV 基线原值 8.42 / 重建 8.419, lambda=1000.0
+E6 官方重合锚点 n=31, MAE_off=8.4559, MAE_ridge_oof=10.4915, head_gap=-2.036
+E6 keep 原: {'keep3': 21, 'keep5': 23, 'keep8': 24}; 平移后: {'keep3': 23, 'keep5': 24, 'keep8': 24}; flips: {'flip3': 2, 'flip5': 1, 'flip8': 0}
+sanity（可复现口径）:
+port  n_common  n_pair_rows                                                                                                                                                                                                                                                                                                                               per_pair  MAE_official_pred_model  MAE_ridge_keep  MAE_official_pred_ct  delta_ridge_minus_official  delta_ridge_minus_predct  n_official_all  MAE_official_all_anchors
+east        24           37 [{"pair_id": 5, "n": 11, "MAE_official": 7.8234, "MAE_ridge": 10.58, "delta_ridge_minus_official": 2.7565}, {"pair_id": 9, "n": 13, "MAE_official": 4.3811, "MAE_ridge": 18.3134, "delta_ridge_minus_official": 13.9324}, {"pair_id": 10, "n": 13, "MAE_official": 4.3811, "MAE_ridge": 7.0718, "delta_ridge_minus_official": 2.6907}]                   5.9588         10.6712               12.2079                      4.7124                   -1.5367              58                    9.2878
+west        10           10                                                                                                                                                                                                                        [{"pair_id": 22, "n": 10, "MAE_official": 15.1535, "MAE_ridge": 19.6359, "delta_ridge_minus_official": 4.4824}]                  15.1535         19.6359               13.5706                      4.4824                    6.0654              17                   17.0801
+论文/域报告声称 sanity: east +0.47, west +3.92 (口径未存档, 见报告讨论)

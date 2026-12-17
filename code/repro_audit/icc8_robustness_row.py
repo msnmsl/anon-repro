@@ -1,0 +1,149 @@
+# -*- coding: utf-8 -*-
+"""Review12 P2 Task 3: the 8-point (wine_red excluded) column for tab:icc-sens.
+
+tab:icc-sens currently reports Spearman rho between the Eq.(1) prediction and
+the observed Type-I size over 9 rows and over 7 rows (the two zero-controls
+diabetes and yacht removed).  The text of Sec. 5 already quotes an 8-point
+value measured with wine_red alone removed; the table has no column for it.
+This script recomputes that column for all four ICC estimators from the
+shipped per-dataset table, with an EXACT permutation p-value over 8! orderings,
+and emits the LaTeX fragment for the extra column.
+
+Data: results/repro_audit/review4_p2_icc_full.csv (shipped)
+Outputs: results/repro_audit/icc8_robustness_row.{json,csv,tex}
+Run: python code/repro_audit/icc8_robustness_row.py
+"""
+import itertools
+import json
+import os
+
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SUPP = os.path.normpath(os.path.join(HERE, "..", ".."))
+RES = os.path.join(SUPP, "results", "repro_audit")
+CSV = os.path.join(RES, "review4_p2_icc_full.csv")
+
+ESTIMATORS = {
+    "mean_trunc": ("pred_mean_trunc", "mean, trunc (baseline)"),
+    "median_trunc": ("pred_median_trunc", "median, trunc"),
+    "mean_raw": ("pred_mean_raw", "mean, no trunc"),
+    "median_raw": ("pred_median_raw", "median, no trunc"),
+}
+ZERO_CONTROLS = ["diabetes", "yacht"]
+
+
+def spearman_exact_p(x, y):
+    """Two-sided exact permutation p for Spearman rho (n! orderings)."""
+    rx = stats.rankdata(x)
+    ry = stats.rankdata(y)
+    obs = float(stats.spearmanr(x, y).statistic)
+    rx = (rx - rx.mean()) / rx.std()
+    ry = (ry - ry.mean()) / ry.std()
+    cnt, tot = 0, 0
+    for perm in itertools.permutations(ry):
+        r = float(np.dot(rx, perm) / len(rx))
+        tot += 1
+        if abs(r) >= abs(obs) - 1e-12:
+            cnt += 1
+    return obs, cnt / tot, tot
+
+
+def main():
+    d = pd.read_csv(CSV, encoding="utf-8-sig")
+    assert len(d) == 9 and d.dataset.is_unique
+    assert abs(stats.spearmanr(d.pred_csv, d.observed).statistic - 0.899) < 1e-3
+
+    sub9 = d
+    sub7 = d[~d.dataset.isin(ZERO_CONTROLS)]
+    sub8 = d[d.dataset != "wine_red"]
+    assert len(sub7) == 7 and len(sub8) == 8
+
+    rows = []
+    for key, (col, label) in ESTIMATORS.items():
+        r9 = stats.spearmanr(sub9[col], sub9.observed)
+        r7 = stats.spearmanr(sub7[col], sub7.observed)
+        r8 = stats.spearmanr(sub8[col], sub8.observed)
+        rho8, p8, nperm = spearman_exact_p(sub8[col].to_numpy(float),
+                                           sub8.observed.to_numpy(float))
+        rho9, p9, _ = spearman_exact_p(sub9[col].to_numpy(float),
+                                       sub9.observed.to_numpy(float))
+        rows.append(dict(estimator=label, key=key,
+                         rho9=float(r9.statistic), p9_asym=float(r9.pvalue),
+                         p9_exact=p9,
+                         rho7=float(r7.statistic), p7_asym=float(r7.pvalue),
+                         rho8=float(r8.statistic), p8_asym=float(r8.pvalue),
+                         p8_exact=p8, n_perm8=nperm,
+                         rho8_check=round(rho8, 4)))
+    T = pd.DataFrame(rows)
+
+    # DEFF ordering vs the baseline estimator (9 rows and 8 rows)
+    ordr = {}
+    for key, (col, label) in ESTIMATORS.items():
+        deff = {"mean_trunc": "DEFF_mean_trunc", "median_trunc": "DEFF_median_trunc",
+                "mean_raw": "DEFF_mean_raw", "median_raw": "DEFF_median_raw"}[key]
+        base = d.DEFF_mean_trunc
+        for tag, sub in (("9", d), ("8", sub8), ("7", sub7)):
+            ordr[f"{key}_{tag}"] = float(
+                stats.spearmanr(sub[deff], sub.DEFF_mean_trunc).statistic)
+
+    base_row = T[T.key == "mean_trunc"].iloc[0]
+    out = {
+        "data": "results/repro_audit/review4_p2_icc_full.csv",
+        "n_rows": {"nine": 9, "seven_no_zero_controls": 7,
+                   "eight_no_wine_red": 8},
+        "dropped_for_eight": ["wine_red"],
+        "table": T.to_dict("records"),
+        "deff_ordering_vs_baseline": ordr,
+        "headline": {
+            "rho8_baseline": float(base_row.rho8),
+            "p8_exact_baseline": float(base_row.p8_exact),
+            "p8_asym_baseline": float(base_row.p8_asym),
+            "printed_text_check_0.892": bool(abs(base_row.rho8 - 0.892) < 5e-4),
+            "printed_text_check_p0.0055": bool(abs(base_row.p8_exact - 0.0055) < 5e-4),
+            "range_rho8_across_estimators": [float(T.rho8.min()), float(T.rho8.max())],
+        },
+        "note": ("8! = 40320 orderings enumerated, so the p-value is exact, not "
+                 "the asymptotic t approximation used for the 9-row column"),
+    }
+
+    T.to_csv(os.path.join(RES, "icc8_robustness_row.csv"), index=False)
+
+    # ---- LaTeX fragment: one extra column + a replacement table -----------
+    tex = []
+    tex.append("% Generated by code/repro_audit/icc8_robustness_row.py")
+    tex.append("% (a) the single added column")
+    tex.append("& $\\rho$ (8 rows, no wine\\_red) & $p_{\\mathrm{exact}}$")
+    tex.append("% (b) full replacement table with the added column")
+    tex.append("\\begin{tabular}{lccccc}")
+    tex.append("\\toprule")
+    tex.append("ICC estimator & $\\rho$ (9 rows) & $\\rho$ (7 rows) "
+               "& $\\rho$ (8 rows) & $p_{\\mathrm{exact}}$ (8 rows) "
+               "& $\\rho$(DEFF vs baseline) \\\\")
+    tex.append("\\midrule")
+    order_label = {"mean_trunc": "baseline", "median_trunc": "one adjacent swap",
+                   "mean_raw": "identical", "median_raw": "one adjacent swap"}
+    for key, (col, label) in ESTIMATORS.items():
+        r = T[T.key == key].iloc[0]
+        tex.append(f"{label} & {r.rho9:.3f} & {r.rho7:.3f} & {r.rho8:.3f} & "
+                   f"{r.p8_exact:.4f} & {ordr[key + '_9']:.3f} \\\\")
+    tex.append("\\bottomrule")
+    tex.append("\\end{tabular}")
+    open(os.path.join(RES, "icc8_robustness_row.tex"), "w",
+         encoding="utf-8").write("\n".join(tex))
+
+    json.dump(out, open(os.path.join(RES, "icc8_robustness_row.json"), "w",
+                        encoding="utf-8"), indent=2, ensure_ascii=False,
+              default=float)
+
+    print(T[["estimator", "rho9", "rho7", "rho8", "p8_exact", "p8_asym"]]
+          .round(4).to_string(index=False))
+    print("DEFF ordering:", {k: round(v, 3) for k, v in ordr.items()})
+    print("headline:", out["headline"])
+    print("wrote", RES)
+
+
+if __name__ == "__main__":
+    main()

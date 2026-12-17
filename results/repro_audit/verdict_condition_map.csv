@@ -1,0 +1,5 @@
+condition,definition,public_threshold,slag_threshold,same_definition,same_threshold
+keep_best,best model = argmin of mean mae_sd over folds (piv.mean().idxmin()); kept iff the two sub-seed cells return the same model id,exact equality of model id; no numeric tolerance,exact equality of model id; no numeric tolerance,yes,yes
+keep_band,"band = 1 + #{non-best models with |t| <= t_.975,df=len(piv)-1}; kept iff |band_1 - band_2| <= 1",|delta band| <= 1,|delta band| <= 1,yes,yes
+keep_tau,tau = mean Kendall tau between fold-wise rank vectors; kept iff |tau_1 - tau_2| <= H_TAU,H_TAU = 0.10,H_TAU = 0.10,yes,yes
+keep_all,"conjunction of keep_best, keep_band, keep_tau",all three True,all three True,yes,yes

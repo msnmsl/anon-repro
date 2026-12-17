@@ -1,0 +1,472 @@
+{
+  "B": 20000,
+  "seed": 20261213,
+  "sample_construction_log": [
+    {
+      "step": "raw CSVs (7)",
+      "n": 6064
+    },
+    {
+      "step": "dataset-size cells",
+      "n": 32
+    },
+    {
+      "step": "dataset-size-subseed cells",
+      "n": 96
+    },
+    {
+      "step": "per-cell MAE rows",
+      "n": 21600
+    },
+    {
+      "step": "pairs rows (type A + type B)",
+      "n": 150
+    },
+    {
+      "step": "type-A pairs",
+      "n": 75
+    }
+  ],
+  "per_dataset": [
+    {
+      "dataset": "concrete",
+      "status": "archived",
+      "n_A": 12,
+      "keep_A": 7,
+      "keep_all_rate": 0.5833333333333334,
+      "keep_best": 0.8333333333333334,
+      "keep_band": 0.9166666666666666,
+      "keep_tau": 0.75,
+      "n_B": 12,
+      "n_cells": 4
+    },
+    {
+      "dataset": "airfoil",
+      "status": "archived",
+      "n_A": 12,
+      "keep_A": 8,
+      "keep_all_rate": 0.6666666666666666,
+      "keep_best": 0.8333333333333334,
+      "keep_band": 0.8333333333333334,
+      "keep_tau": 0.9166666666666666,
+      "n_B": 12,
+      "n_cells": 4
+    },
+    {
+      "dataset": "diabetes",
+      "status": "archived",
+      "n_A": 9,
+      "keep_A": 0,
+      "keep_all_rate": 0.0,
+      "keep_best": 0.2222222222222222,
+      "keep_band": 0.7777777777777778,
+      "keep_tau": 0.5555555555555556,
+      "n_B": 9,
+      "n_cells": 3
+    },
+    {
+      "dataset": "energy",
+      "status": "new",
+      "n_A": 12,
+      "keep_A": 10,
+      "keep_all_rate": 0.8333333333333334,
+      "keep_best": 1.0,
+      "keep_band": 1.0,
+      "keep_tau": 0.8333333333333334,
+      "n_B": 12,
+      "n_cells": 4
+    },
+    {
+      "dataset": "realestate",
+      "status": "new",
+      "n_A": 9,
+      "keep_A": 1,
+      "keep_all_rate": 0.1111111111111111,
+      "keep_best": 0.5555555555555556,
+      "keep_band": 0.7777777777777778,
+      "keep_tau": 0.4444444444444444,
+      "n_B": 9,
+      "n_cells": 3
+    },
+    {
+      "dataset": "wine_red",
+      "status": "new",
+      "n_A": 12,
+      "keep_A": 6,
+      "keep_all_rate": 0.5,
+      "keep_best": 0.5833333333333334,
+      "keep_band": 0.6666666666666666,
+      "keep_tau": 0.5833333333333334,
+      "n_B": 12,
+      "n_cells": 4
+    },
+    {
+      "dataset": "yacht",
+      "status": "new",
+      "n_A": 9,
+      "keep_A": 7,
+      "keep_all_rate": 0.7777777777777778,
+      "keep_best": 1.0,
+      "keep_band": 0.7777777777777778,
+      "keep_tau": 1.0,
+      "n_B": 9,
+      "n_cells": 3
+    }
+  ],
+  "pooled_A": {
+    "n": 75,
+    "kept": 39,
+    "rate": 0.52,
+    "keep_best": 0.7333333333333333,
+    "keep_band": 0.8266666666666667,
+    "keep_tau": 0.7333333333333333
+  },
+  "domain_heterogeneity": {
+    "min": 0.0,
+    "max": 0.8333333333333334,
+    "range": 0.8333333333333334,
+    "sd": 0.32252084319850105,
+    "n_zero": 1,
+    "n_one": 0
+  },
+  "bootstrap": {
+    "dataset_7": {
+      "n_clusters": 7,
+      "se": 0.10286669480476687,
+      "ci": [
+        0.30434782608695654,
+        0.7023809523809523
+      ],
+      "point": 0.52,
+      "n_pairs": 75
+    },
+    "dataset_subseed_21": {
+      "n_clusters": 21,
+      "se": 0.05983287118894466,
+      "ci": [
+        0.3958333333333333,
+        0.6298701298701299
+      ],
+      "point": 0.52,
+      "n_pairs": 150,
+      "n_expanded_observations": 150,
+      "semantic": "each pair appears once under each of its two sub-seeds"
+    },
+    "cell_25": {
+      "n_clusters": 25,
+      "se": 0.08820545971726453,
+      "ci": [
+        0.3466666666666667,
+        0.6933333333333334
+      ],
+      "point": 0.52,
+      "n_pairs": 75
+    },
+    "cell_11_recomputed": {
+      "n_clusters": 11,
+      "se": 0.13017053295570052,
+      "ci": [
+        0.21212121212121213,
+        0.696969696969697
+      ],
+      "point": 0.45454545454545453,
+      "n_pairs": 33
+    },
+    "dataset_3_recomputed": {
+      "n_clusters": 3,
+      "se": 0.1612321281433373,
+      "ci": [
+        0.0,
+        0.6666666666666666
+      ],
+      "point": 0.45454545454545453,
+      "n_pairs": 33
+    },
+    "archived_reference": {
+      "se": 0.131,
+      "ci": [
+        0.21,
+        0.7
+      ],
+      "rate": 0.455,
+      "n_pairs": 33,
+      "n_cells": 11
+    }
+  },
+  "ranking_disagreement": [
+    {
+      "dataset": "concrete",
+      "n_cells": 15,
+      "distinct_winners": 2,
+      "winners": [
+        "HistGB",
+        "XGBoost"
+      ],
+      "winner_counts": {
+        "HistGB": 4,
+        "XGBoost": 11
+      },
+      "typeA_keep_best": 0.8333333333333334,
+      "typeA_keep_best_n": 10,
+      "typeA_n": 12,
+      "verdict": "ranking disagreement"
+    },
+    {
+      "dataset": "airfoil",
+      "n_cells": 15,
+      "distinct_winners": 2,
+      "winners": [
+        "ExtraTrees",
+        "XGBoost"
+      ],
+      "winner_counts": {
+        "ExtraTrees": 1,
+        "XGBoost": 14
+      },
+      "typeA_keep_best": 0.8333333333333334,
+      "typeA_keep_best_n": 10,
+      "typeA_n": 12,
+      "verdict": "ranking disagreement"
+    },
+    {
+      "dataset": "diabetes",
+      "n_cells": 12,
+      "distinct_winners": 3,
+      "winners": [
+        "ExtraTrees",
+        "PLS",
+        "Ridge"
+      ],
+      "winner_counts": {
+        "ExtraTrees": 2,
+        "PLS": 5,
+        "Ridge": 5
+      },
+      "typeA_keep_best": 0.2222222222222222,
+      "typeA_keep_best_n": 2,
+      "typeA_n": 9,
+      "verdict": "ranking disagreement"
+    },
+    {
+      "dataset": "energy",
+      "n_cells": 15,
+      "distinct_winners": 1,
+      "winners": [
+        "XGBoost"
+      ],
+      "winner_counts": {
+        "XGBoost": 15
+      },
+      "typeA_keep_best": 1.0,
+      "typeA_keep_best_n": 12,
+      "typeA_n": 12,
+      "verdict": "single model dominates (no ranking information)"
+    },
+    {
+      "dataset": "realestate",
+      "n_cells": 12,
+      "distinct_winners": 2,
+      "winners": [
+        "ExtraTrees",
+        "RF"
+      ],
+      "winner_counts": {
+        "ExtraTrees": 2,
+        "RF": 10
+      },
+      "typeA_keep_best": 0.5555555555555556,
+      "typeA_keep_best_n": 5,
+      "typeA_n": 9,
+      "verdict": "ranking disagreement"
+    },
+    {
+      "dataset": "wine_red",
+      "n_cells": 15,
+      "distinct_winners": 4,
+      "winners": [
+        "ExtraTrees",
+        "KNN",
+        "PLS",
+        "SVR"
+      ],
+      "winner_counts": {
+        "ExtraTrees": 12,
+        "KNN": 1,
+        "PLS": 1,
+        "SVR": 1
+      },
+      "typeA_keep_best": 0.5833333333333334,
+      "typeA_keep_best_n": 7,
+      "typeA_n": 12,
+      "verdict": "ranking disagreement"
+    },
+    {
+      "dataset": "yacht",
+      "n_cells": 12,
+      "distinct_winners": 1,
+      "winners": [
+        "XGBoost"
+      ],
+      "winner_counts": {
+        "XGBoost": 12
+      },
+      "typeA_keep_best": 1.0,
+      "typeA_keep_best_n": 9,
+      "typeA_n": 9,
+      "verdict": "single model dominates (no ranking information)"
+    }
+  ],
+  "pair_audit": {
+    "concrete": {
+      "pairs": 12,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300,
+        600
+      ],
+      "n_cells": 12,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    },
+    "airfoil": {
+      "pairs": 12,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300,
+        600
+      ],
+      "n_cells": 12,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    },
+    "diabetes": {
+      "pairs": 9,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300
+      ],
+      "n_cells": 9,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    },
+    "energy": {
+      "pairs": 12,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300,
+        600
+      ],
+      "n_cells": 12,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    },
+    "realestate": {
+      "pairs": 9,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300
+      ],
+      "n_cells": 9,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    },
+    "wine_red": {
+      "pairs": 12,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300,
+        600
+      ],
+      "n_cells": 12,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    },
+    "yacht": {
+      "pairs": 9,
+      "pairs_per_cell": [
+        1
+      ],
+      "pairs_per_n": [
+        3
+      ],
+      "n_values": [
+        80,
+        150,
+        300
+      ],
+      "n_cells": 9,
+      "sub_seeds": [
+        "01",
+        "02",
+        "12"
+      ],
+      "all_flag_consistent": true
+    }
+  }
+}

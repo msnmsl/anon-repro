@@ -1,0 +1,8 @@
+*.bak*
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.tmp
+*.swp
+.DS_Store

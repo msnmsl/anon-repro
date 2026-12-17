@@ -1,0 +1,288 @@
+{
+  "source_dir": "code/nammd_exp/w3/data",
+  "dest_dir": "results/repro_audit/expansion4/data",
+  "datasets": {
+    "concrete": {
+      "status": "verbatim copy",
+      "raw_shape": [
+        1030,
+        9
+      ],
+      "prepared_shape": [
+        1030,
+        9
+      ],
+      "raw_columns": [
+        "Cement (component 1)(kg in a m^3 mixture)",
+        "Blast Furnace Slag (component 2)(kg in a m^3 mixture)",
+        "Fly Ash (component 3)(kg in a m^3 mixture)",
+        "Water  (component 4)(kg in a m^3 mixture)",
+        "Superplasticizer (component 5)(kg in a m^3 mixture)",
+        "Coarse Aggregate  (component 6)(kg in a m^3 mixture)",
+        "Fine Aggregate (component 7)(kg in a m^3 mixture)",
+        "Age (day)",
+        "target"
+      ],
+      "prepared_columns": [
+        "Cement (component 1)(kg in a m^3 mixture)",
+        "Blast Furnace Slag (component 2)(kg in a m^3 mixture)",
+        "Fly Ash (component 3)(kg in a m^3 mixture)",
+        "Water  (component 4)(kg in a m^3 mixture)",
+        "Superplasticizer (component 5)(kg in a m^3 mixture)",
+        "Coarse Aggregate  (component 6)(kg in a m^3 mixture)",
+        "Fine Aggregate (component 7)(kg in a m^3 mixture)",
+        "Age (day)",
+        "target"
+      ],
+      "dropped_columns": [],
+      "raw_sha256": "d2f93c0b535b950326d30195e7117c9d6d9f26697f54e0f24a3ca8351c5a5b42",
+      "prepared_sha256": "d2f93c0b535b950326d30195e7117c9d6d9f26697f54e0f24a3ca8351c5a5b42",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 25,
+      "n_unique_rows": 1005,
+      "n_full": 1030
+    },
+    "airfoil": {
+      "status": "verbatim copy",
+      "raw_shape": [
+        1503,
+        6
+      ],
+      "prepared_shape": [
+        1503,
+        6
+      ],
+      "raw_columns": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "target"
+      ],
+      "prepared_columns": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "target"
+      ],
+      "dropped_columns": [],
+      "raw_sha256": "484560f12a520526e994a2f55c15e167eda38acbe5b0e12aa1aca3a823895957",
+      "prepared_sha256": "484560f12a520526e994a2f55c15e167eda38acbe5b0e12aa1aca3a823895957",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 0,
+      "n_unique_rows": 1503,
+      "n_full": 1503
+    },
+    "diabetes": {
+      "status": "verbatim copy",
+      "raw_shape": [
+        442,
+        11
+      ],
+      "prepared_shape": [
+        442,
+        11
+      ],
+      "raw_columns": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "target"
+      ],
+      "prepared_columns": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "target"
+      ],
+      "dropped_columns": [],
+      "raw_sha256": "135d59d2ba53179fee4520a6e1e6d6b7b92c8b5beeede48bead69b4a74d61f77",
+      "prepared_sha256": "135d59d2ba53179fee4520a6e1e6d6b7b92c8b5beeede48bead69b4a74d61f77",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 0,
+      "n_unique_rows": 442,
+      "n_full": 442
+    },
+    "energy": {
+      "status": "cleaned",
+      "raw_shape": [
+        768,
+        10
+      ],
+      "prepared_shape": [
+        768,
+        9
+      ],
+      "raw_columns": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "target",
+        "y2"
+      ],
+      "prepared_columns": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "target"
+      ],
+      "dropped_columns": [
+        "y2"
+      ],
+      "raw_sha256": "cc8430f76d27e85558f687dc8d4bcc417dd3efbe470e9259f48737071c539cc5",
+      "prepared_sha256": "aa6ef67ca39d222d0ba934cc7faa2bee600cc0b140dac96d3a232defa1c5f1b0",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 0,
+      "n_unique_rows": 768,
+      "n_full": 768
+    },
+    "realestate": {
+      "status": "cleaned",
+      "raw_shape": [
+        414,
+        8
+      ],
+      "prepared_shape": [
+        414,
+        7
+      ],
+      "raw_columns": [
+        "No",
+        "X1 transaction date",
+        "X2 house age",
+        "X3 distance to the nearest MRT station",
+        "X4 number of convenience stores",
+        "X5 latitude",
+        "X6 longitude",
+        "target"
+      ],
+      "prepared_columns": [
+        "X1 transaction date",
+        "X2 house age",
+        "X3 distance to the nearest MRT station",
+        "X4 number of convenience stores",
+        "X5 latitude",
+        "X6 longitude",
+        "target"
+      ],
+      "dropped_columns": [
+        "No"
+      ],
+      "raw_sha256": "676443cb1d9699b5dea95320d078669e463e08cbb7ea9190aaee822b287df3c4",
+      "prepared_sha256": "5ad95008fad92a5f92dbd6dcae9da1fdbdb0889c666e3a0fa517e1adc2b6a0fa",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 0,
+      "n_unique_rows": 414,
+      "n_full": 414
+    },
+    "wine_red": {
+      "status": "cleaned",
+      "raw_shape": [
+        1599,
+        12
+      ],
+      "prepared_shape": [
+        1599,
+        12
+      ],
+      "raw_columns": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol",
+        "target"
+      ],
+      "prepared_columns": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol",
+        "target"
+      ],
+      "dropped_columns": [],
+      "raw_sha256": "b296b75751d948667ba9dc0b7fd756eeda1fdaa8fb561465686bd870ca86a9ee",
+      "prepared_sha256": "b296b75751d948667ba9dc0b7fd756eeda1fdaa8fb561465686bd870ca86a9ee",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 240,
+      "n_unique_rows": 1359,
+      "n_full": 1599
+    },
+    "yacht": {
+      "status": "cleaned",
+      "raw_shape": [
+        308,
+        7
+      ],
+      "prepared_shape": [
+        308,
+        7
+      ],
+      "raw_columns": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "target"
+      ],
+      "prepared_columns": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "target"
+      ],
+      "dropped_columns": [],
+      "raw_sha256": "262d5086d2eb3201b24ca5d8c0bd115180987e6b24026eaa6fd013051fd0ced4",
+      "prepared_sha256": "262d5086d2eb3201b24ca5d8c0bd115180987e6b24026eaa6fd013051fd0ced4",
+      "n_missing_cells": 0,
+      "n_duplicate_rows": 0,
+      "n_unique_rows": 308,
+      "n_full": 308
+    }
+  }
+}
